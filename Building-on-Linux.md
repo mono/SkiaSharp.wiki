@@ -1,0 +1,42 @@
+Building on Linux is simple, and just has a few requirements:
+
+ 1. Install .NET Core (https://www.microsoft.com/net/core)
+ 1. Install `mono-complete` and `referenceassemblies-pcl` (http://www.mono-project.com/download/#download-lin)
+ 1. Install libfontconfig1-dev
+
+Once all the dependencies are installed, start the SkiaSharp download and build:
+
+ 1. Clone SkiaSharp
+ 1. Initialize submodules
+ 1. Build
+
+An example script that can be run on Ubuntu 16.10:
+
+```bash
+# Install .NET Core
+sudo sh -c 'echo "deb [arch=amd64] https://apt-mo.trafficmanager.net/repos/dotnet-release/ yakkety main" > /etc/apt/sources.list.d/dotnetdev.list'
+sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 417A0893
+sudo apt-get update
+sudo apt-get install dotnet-dev-1.0.0-preview2.1-003177
+
+# Install Mono
+sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 3FA7E0328081BFF6A14DA29AA6A19B38D3D831EF
+echo "deb http://download.mono-project.com/repo/debian wheezy main" | sudo tee /etc/apt/sources.list.d/mono-xamarin.list
+sudo apt-get update
+sudo apt-get install mono-complete referenceassemblies-pcl
+
+# Install libfontconfig1-dev
+sudo apt-get install libfontconfig1-dev
+
+# Clone SkiaSharp
+mkdir -p ~/Projects
+cd ~/Projects
+git clone https://github.com/mono/SkiaSharp.git
+cd SkiaSharp
+
+# Initialize submodules
+git submodule update --init --recursive
+
+# Build
+./bootstrapper.sh -t everything
+```
