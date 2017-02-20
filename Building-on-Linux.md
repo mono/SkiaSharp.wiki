@@ -10,7 +10,6 @@ Because SkiaSharp currently build with g++ 4.8, you may have to install that ver
 
  1. Install `g++-4.8-multilib`
 
-
 Once all the dependencies are installed, start the SkiaSharp download and build:
 
  1. Clone SkiaSharp
@@ -50,5 +49,5 @@ cd SkiaSharp
 git submodule update --init --recursive
 
 # Build
-./bootstrapper.sh -t everything
+CC=gcc-4.8 CXX=g++-4.8 AR=gcc-ar-4.8 NM=gcc-nm-4.8 ./bootstrapper.sh -t everything
 ```
