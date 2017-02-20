@@ -1,8 +1,15 @@
 Building on Linux is simple, and just has a few requirements:
 
- 1. Install .NET Core (https://www.microsoft.com/net/core)
- 1. Install `mono-complete` and `referenceassemblies-pcl` (http://www.mono-project.com/download/#download-lin)
+ 1. Install .NET Core
+    https://www.microsoft.com/net/core
+ 1. Install `mono-complete` and `referenceassemblies-pcl`
+    http://www.mono-project.com/download/#download-lin
  1. Install libfontconfig1-dev
+
+Because SkiaSharp currently build with g++ 4.8, you may have to install that version:
+
+ 1. Install `g++-4.8-multilib`
+
 
 Once all the dependencies are installed, start the SkiaSharp download and build:
 
@@ -26,7 +33,12 @@ sudo apt-get update
 sudo apt-get install mono-complete referenceassemblies-pcl
 
 # Install libfontconfig1-dev
+sudo apt-get update
 sudo apt-get install libfontconfig1-dev
+
+# Install g++ 4.8
+sudo apt-get update
+sudo apt install g++-4.8-multilib
 
 # Clone SkiaSharp
 mkdir -p ~/Projects
