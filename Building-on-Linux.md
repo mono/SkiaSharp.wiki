@@ -6,7 +6,7 @@ Building on Linux is simple, and just has a few requirements:
     http://www.mono-project.com/download/#download-lin
  1. Install libfontconfig1-dev
 
-Because SkiaSharp currently build with g++ 4.8, you may have to install that version:
+Because SkiaSharp currently only builds with g++ 4.8, you may have to install that version:
 
  1. Install `g++-4.8-multilib`
 
