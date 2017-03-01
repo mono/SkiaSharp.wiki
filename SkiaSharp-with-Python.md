@@ -10,7 +10,7 @@ Forgive this awful code I am sure I have just released on the world, but here is
 ./bootstrapper.sh -t externals-mac
 
 # Linux
-./bootstrapper.sh -t externals-mac
+./bootstrapper.sh -t externals-linux
 ```
 
 This will pop out the native bits in the `<skiasharp-root>/output/<platform>/libSkiaSharp.xxx` path. These are just plain old C/C++ binaries that anyone should be able to use from any language. *Note: you can also download and extract the NuGet (http://www.nuget.org/packages/SkiaSharp). All the binaries are in the `runtimes` folder in the root of the zip.*
