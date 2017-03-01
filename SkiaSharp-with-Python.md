@@ -205,3 +205,5 @@ class SKFileWStream(object):
     def __del__(self): 
         libSkiaSharp.sk_filewstream_destroy(self.__HANDLE)
 ```
+
+The full script can be found here: https://gist.github.com/mattleibow/d4fa01931b2f8e283b61f5fa294dd894
