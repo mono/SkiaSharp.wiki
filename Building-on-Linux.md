@@ -4,6 +4,7 @@ Building on Linux is simple, and just has a few requirements:
     _https://www.microsoft.com/net/core_  
  1. Install Mono (`mono-complete` and `referenceassemblies-pcl`)  
     _http://www.mono-project.com/download/#download-lin_
+ 1. Install MSBuild (`msbuild`)  
  1. Install Native Dependencies (`libfontconfig1-dev` and `libglu1-mesa-dev`)
 
 Because SkiaSharp currently only builds with g++ 4.8, you may have to install that version:
@@ -29,7 +30,7 @@ sudo apt-get install dotnet-dev-1.0.4
 sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 3FA7E0328081BFF6A14DA29AA6A19B38D3D831EF
 echo "deb http://download.mono-project.com/repo/debian wheezy main" | sudo tee /etc/apt/sources.list.d/mono-xamarin.list
 sudo apt-get update
-sudo apt-get install mono-complete referenceassemblies-pcl
+sudo apt-get install mono-complete referenceassemblies-pcl msbuild
 
 # Install Native Dependencies
 sudo apt-get update
