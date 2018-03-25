@@ -18,7 +18,7 @@ In order to build `libSkiaSharp`, Google's [**depot_tools**](https://chromium.go
 
 ## Building
 
-Once **skia** and **depot_tools** are cloned, building happens in 3 steps (before anything happens, make sure you are working in the directory that you cloned **skia** into):
+Once **skia** and **depot_tools** are cloned, building happens in 3 steps (before anything happens, make sure you are working in the directory that you cloned **skia** into - eg `cd skia`):
 
 First, synchronize the **skia** dependencies:
 
