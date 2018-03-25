@@ -40,3 +40,13 @@ Finally, build the native `libSkiaSharp.so` binary:
     ../depot_tools/ninja 'SkiaSharp' -C 'out/Linux/x64'
 
 Once the build completes, there will be a file located at `out/Linux/x64/libSkiaSharp.so.60.1.0` which can be renamed to `libSkiaSharp.so` and used for SkiaSharp apps.
+
+## Customizing
+
+To build other types of linux-y binaries, you can tweak the `--args` value. Some example are:
+
+ - disable GPU: `--args='... skia_enable_gpu=false ...'`
+ - customize the compilers: `--args='... cc="gcc" cxx="g++" ar="ar" ...'`
+ - adding C/C++ flags: `--args='... extra_cflags_c="..." extra_cflags_cc="..." ...'`
+ - adding linker flags: `--args='... extra_ldflags="..." ...'`
+ - adding assembler flags: `--args='... extra_asmflags="..." ...'`
