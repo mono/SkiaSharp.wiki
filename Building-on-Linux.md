@@ -49,7 +49,7 @@ To build other types of linux-y binaries, you can tweak the `--args` value. Some
  - customize the compilers:  
    `--args='... cc="gcc" cxx="g++" ar="ar" ...'`
  - adding C/C++ flags:
-    - flags for both C/C++:  
+    - flags for both C & C++:  
       `--args='... extra_cflags=[ "..." ] ...'`
     - flags for just C:  
       `--args='... extra_cflags_c=[ "..." ] ...'`
