@@ -32,6 +32,7 @@ Next, create the build (ninja) files using various arguments:
         skia_use_icu=false skia_use_sfntly=false skia_use_piex=true
         skia_use_system_expat=false skia_use_system_freetype2=false skia_use_system_libjpeg_turbo=false skia_use_system_libpng=false skia_use_system_libwebp=false skia_use_system_zlib=false
         skia_enable_gpu=true
+        extra_cflags=[ "-DSKIA_C_DLL" ]
         linux_soname_version="60.1.0"'
 
 Finally, build the native `libSkiaSharp.so` binary:
