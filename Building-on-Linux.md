@@ -26,7 +26,7 @@ First, synchronize the **skia** dependencies:
 
 Next, create the build (ninja) files using various arguments:
 
-    ./bin/gn gen 'out/Linux/x64' --args='
+    ./bin/gn gen 'out/linux/x64' --args='
         is_official_build=true skia_enable_tools=false
         target_os="linux" target_cpu="x64"
         skia_use_icu=false skia_use_sfntly=false skia_use_piex=true
@@ -39,7 +39,7 @@ Finally, build the native `libSkiaSharp.so` binary:
 
     ../depot_tools/ninja 'SkiaSharp' -C 'out/Linux/x64'
 
-Once the build completes, there will be a file located at `out/Linux/x64/libSkiaSharp.so.60.1.0` which can be renamed to `libSkiaSharp.so` and used for SkiaSharp apps.
+Once the build completes, there will be a file located at `out/linux/x64/libSkiaSharp.so.60.1.0` which can be renamed to `libSkiaSharp.so` and used for SkiaSharp apps.
 
 ## Customizing
 
