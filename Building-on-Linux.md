@@ -14,7 +14,7 @@ To build the current master, check out `xamarin-mobile-bindings` as this is the 
 
 In order to build `libSkiaSharp`, Google's [**depot_tools**](https://chromium.googlesource.com/chromium/tools/depot_tools.git) is also required:
 
-    $ https://chromium.googlesource.com/chromium/tools/depot_tools.git
+    $ git clone https://chromium.googlesource.com/chromium/tools/depot_tools.git
 
 ## Building
 
