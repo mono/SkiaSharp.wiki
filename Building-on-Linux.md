@@ -26,7 +26,7 @@ First, synchronize the **skia** dependencies:
 
 Next, create the build (ninja) files using various arguments:
 
-    ./bin/gn 'out/Linux/x64' --args='
+    ./bin/gn gen 'out/Linux/x64' --args='
         is_official_build=true skia_enable_tools=false
         target_os="linux" target_cpu="x64"
         skia_use_icu=false skia_use_sfntly=false skia_use_piex=true
