@@ -34,12 +34,13 @@ sudo apt-get update
 sudo apt-get install mono-complete referenceassemblies-pcl msbuild
 
 # Install Native Dependencies
-sudo apt-get update
 sudo apt-get install libfontconfig1-dev libglu1-mesa-dev
 
 # Install g++ 4.8
-sudo apt-get update
 sudo apt install g++-4.8-multilib
+
+# Install Emoji Fonts
+sudo apt install ttf-ancient-fonts
 
 # Clone SkiaSharp
 mkdir -p ~/Projects
