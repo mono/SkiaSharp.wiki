@@ -46,5 +46,5 @@ public class SKPaint : SKObject
 As a result, the C# API functions and appears the same as the C++ API.
 
 Since the C API is currently a work in progress of the Skia project, we 
-maintain a fork in github.com/mono/skia that has our additions.   We intend
+maintain a fork in https://github.com/mono/skia that has our additions. We intend
 to upstream those changes to Google.
