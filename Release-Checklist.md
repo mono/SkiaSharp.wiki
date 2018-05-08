@@ -14,7 +14,7 @@
  - Docs
     - All docs have been generated from the assemblies
     - All docs are completed (no "To be added.")
-       - The docs may need to be re-generated if there are new extension methods
+    - The docs may need to be re-generated if there are new extension methods
 
 ## Publish
 
