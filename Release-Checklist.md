@@ -4,6 +4,7 @@
     - All tags are correct (if new platforms were added)
     - All XML intellisense files are alongside the assemblies
     - All NuGets are signed
+    - All NuGets are correct - fwlinks, legal, icons, license
  - Samples
     - All samples build and deploy in Release
     - All samples gallery samples render correctly for both CPU and GPU
