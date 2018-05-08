@@ -1,5 +1,3 @@
-**SkiaSharp v1.60.1 has not yet been released, thus some commands may not work properly - specifically the `v1.60.1` branch. To build now, use the `xamarin-mobile-bindings` branch.**
-
 As of v1.60.1, building libSkiaSharp.so is very easy and does not even require the mono/SkiaSharp repository. However, it is best to just clone the [**mono/SkiaSharp**](https://github.com/mono/SkiaSharp) repository as it also pulls down additional tools used to build skia, namely [**depot_tools**](https://chromium.googlesource.com/chromium/tools/depot_tools.git).
 
 _Prior to v1.60.1, use the ["Building on Linux (LEGACY)"](https://github.com/mono/SkiaSharp/wiki/Building-on-Linux-(LEGACY)) guide._
