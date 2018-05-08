@@ -35,7 +35,7 @@ Next, create the build (ninja) files using various arguments:
 
 Finally, build the native `libSkiaSharp.so` binary:
 
-    ../depot_tools/ninja 'SkiaSharp' -C 'out/Linux/x64'
+    ../depot_tools/ninja 'SkiaSharp' -C 'out/linux/x64'
 
 Once the build completes, there will be a file located at `out/linux/x64/libSkiaSharp.so.60.1.0` which can be renamed to `libSkiaSharp.so` and used for SkiaSharp apps.
 
