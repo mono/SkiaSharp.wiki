@@ -1,11 +1,24 @@
 ## Before Publish
 
+ - NuGets
+    - All tags are correct (if new platforms were added)
+    - All XML intellisense files are alongside the assemblies
+    - All NuGets are signed
  - Samples
     - All samples build and deploy in Release
-    - All samples gallery samples render correctly
+    - All samples gallery samples render correctly for both CPU and GPU
+    - All samples in "samples.zip" have valid paths/references and deploy in Release
+ - Workbooks
+    - All workbooks are using the latest SkiaSharp
+    - All workbooks run
  - Docs
     - All docs have been generated from the assemblies
     - All docs are completed (no "To be added.")
+       - The docs may need to be re-generated if there are new extension methods
+
+## Publish
+
+ - Do not publish the preview NuGets
 
 ## After Publish
 
