@@ -20,6 +20,8 @@
 ## Publish
 
  - Do not publish the preview NuGets
+ - The "samples.zip" is attached to the release
+ - Both "libSkiaSharp.so" and "libHarfBuzzSharp.so" are attached to the release
 
 ## After Publish
 
