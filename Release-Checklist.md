@@ -24,4 +24,5 @@
 ## After Publish
 
  - The repo is tagged with v1.MM.x
+ - The milestones/projects are closed with a link to the release notes
  - The release notes are completed
