@@ -9,6 +9,7 @@
     - All samples build and deploy in Release
     - All samples gallery samples render correctly for both CPU and GPU
     - All samples in "samples.zip" have valid paths/references and deploy in Release
+    - The UWP samples pass the WACK tests (Windows App Certification Kit)
  - Workbooks
     - All workbooks are using the latest SkiaSharp
     - All workbooks run
