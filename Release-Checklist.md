@@ -1,5 +1,11 @@
 ## Before Publish
 
+ - Native Assets
+    - All assets have not increased in size
+    - All asset file sizes are in the range 4MB (x86/arm) to 6MB (x64/arm64)
+ - Managed Assemblies
+    - All assemblies are strong named (except forms and workbooks as they depend on unsigned assemblies)
+    - All assemblies have assembly attributes
  - NuGets
     - All tags are correct (if new platforms were added)
     - All XML intellisense files are alongside the assemblies
