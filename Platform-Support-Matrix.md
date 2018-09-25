@@ -15,7 +15,7 @@
     <th>Xamarin.Forms View</th>
   </tr>
   <tr>
-    <td align="center"><b>Android</b></td>
+    <td align="right"><b>Android</b></td>
     <!-- CPU -->
     <td align="center">✔️<br/><code>SKSurface</code></td>
     <td align="center">✔️<br/><code>SKCanvasView</code><br/><code>SKSurfaceView</code></td>
@@ -26,7 +26,7 @@
     <td align="center">✔️<br/><code>SKGLView</code></td>
   </tr>
   <tr>
-    <td align="center"><b>GTK</b></td>
+    <td align="right"><b>GTK</b></td>
     <!-- CPU -->
     <td align="center">✔️<br/><code>SKSurface</code></td>
     <td align="center">✔️<br/><code>SKWidget</code></td>
@@ -37,7 +37,7 @@
     <td align="center">🔜<br/><em>(coming soon)</em></td>
   </tr>
   <tr>
-    <td align="center"><b>iOS</b></td>
+    <td align="right"><b>iOS</b></td>
     <!-- CPU -->
     <td align="center">✔️<br/><code>SKSurface</code></td>
     <td align="center">✔️<br/><code>SKCanvasView</code><br/><code>SKCanvasLayer</code></td>
@@ -48,7 +48,7 @@
     <td align="center">✔️<br/><code>SKGLView</code></td>
   </tr>
   <tr>
-    <td align="center"><b>macOS</b></td>
+    <td align="right"><b>macOS</b></td>
     <!-- CPU -->
     <td align="center">✔️<br/><code>SKSurface</code></td>
     <td align="center">✔️<br/><code>SKCanvasView</code>️<br/><code>SKCanvasLayer</code></td>
@@ -59,7 +59,7 @@
     <td align="center">✔️<br/><code>SKGLView</code></td>
   </tr>
   <tr>
-    <td align="center"><b>Tizen</b></td>
+    <td align="right"><b>Tizen</b></td>
     <!-- CPU -->
     <td align="center">✔️<br/><code>SKSurface</code></td>
     <td align="center">✔️<br/><code>SKCanvasView</code></td>
@@ -70,7 +70,7 @@
     <td align="center">✔️<br/><code>SKGLView</code></td>
   </tr>
   <tr>
-    <td align="center"><b>tvOS</b></td>
+    <td align="right"><b>tvOS</b></td>
     <!-- CPU -->
     <td align="center">✔️<br/><code>SKSurface</code></td>
     <td align="center">✔️<br/><code>SKCanvasView</code><br/><code>SKCanvasLayer</code></td>
@@ -81,7 +81,7 @@
     <td align="center">❌<br/><em>(not supported by Xamarin.Forms)</em></td>
   </tr>
   <tr>
-    <td align="center"><b>UWP</b></td>
+    <td align="right"><b>UWP</b></td>
     <!-- CPU -->
     <td align="center">✔️<br/><code>SKSurface</code></td>
     <td align="center">✔️<br/><code>SKXamlCanvas</code></td>
@@ -92,7 +92,7 @@
     <td align="center">✔️<br/><code>SKGLView</code></td>
   </tr>
   <tr>
-    <td align="center"><b>watchOS</b></td>
+    <td align="right"><b>watchOS</b></td>
     <!-- CPU -->
     <td align="center">✔️<br/><code>SKSurface</code></td>
     <td align="center">🕵️<br/><em>(under investigation)</em></td>
@@ -103,7 +103,7 @@
     <td align="center">❌<br/><em>(not supported by Xamarin.Forms)</em></td>
   </tr>
   <tr>
-    <td align="center"><b>Windows.Forms</b></td>
+    <td align="right"><b>WinForms</b></td>
     <!-- CPU -->
     <td align="center">✔️<br/><code>SKSurface</code></td>
     <td align="center">✔️<br/><code>SKControl</code></td>
@@ -114,7 +114,7 @@
     <td align="center">❌<br/><em>(not supported by Xamarin.Forms)</em></td>
   </tr>
   <tr>
-    <td align="center"><b>WPF</b></td>
+    <td align="right"><b>WPF</b></td>
     <!-- CPU -->
     <td align="center">✔️<br/><code>SKSurface</code></td>
     <td align="center">✔️<br/><code>SKElement</code></td>
