@@ -61,10 +61,10 @@
     <td align="right"><b>tvOS</b></td>
     <!-- CPU -->
     <td align="center">✔️<br/><code>SKCanvasView</code><br/><code>SKCanvasLayer</code></td>
-    <td align="center">❌<br/><em>(not supported by Xamarin.Forms)</em></td>
+    <td align="center">❌<br/><em>(Xamarin.Forms)</em></td>
     <!-- GPU -->
     <td align="center">✔️<br/><code>SKGLView</code><br/><code>SKGLLayer</code></td>
-    <td align="center">❌<br/><em>(not supported by Xamarin.Forms)</em></td>
+    <td align="center">❌<br/><em>(Xamarin.Forms)</em></td>
   </tr>
   <tr>
     <td align="right"><b>UWP</b></td>
@@ -79,19 +79,19 @@
     <td align="right"><b>watchOS</b></td>
     <!-- CPU -->
     <td align="center">🕵️<br/><em>(under investigation)</em></td>
-    <td align="center">❌<br/><em>(not supported by Xamarin.Forms)</em></td>
+    <td align="center">❌<br/><em>(Xamarin.Forms)</em></td>
     <!-- GPU -->
     <td align="center">🕵️<br/><em>(under investigation)</em></td>
-    <td align="center">❌<br/><em>(not supported by Xamarin.Forms)</em></td>
+    <td align="center">❌<br/><em>(Xamarin.Forms)</em></td>
   </tr>
   <tr>
     <td align="right"><b>WinForms</b></td>
     <!-- CPU -->
     <td align="center">✔️<br/><code>SKControl</code></td>
-    <td align="center">❌<br/><em>(not supported by Xamarin.Forms)</em></td>
+    <td align="center">❌<br/><em>(Xamarin.Forms)</em></td>
     <!-- GPU -->
     <td align="center">✔️<br/><code>SKGLControl</code></td>
-    <td align="center">❌<br/><em>(not supported by Xamarin.Forms)</em></td>
+    <td align="center">❌<br/><em>(Xamarin.Forms)</em></td>
   </tr>
   <tr>
     <td align="right"><b>WPF</b></td>
