@@ -7,10 +7,10 @@
   </tr>
   <tr>
     <th></th>
-    <th>Native View</th>
-    <th>Xamarin.Forms View</th>
-    <th>Native View</th>
-    <th>Xamarin.Forms View</th>
+    <th>Native</th>
+    <th>Xamarin.Forms</th>
+    <th>Native</th>
+    <th>Xamarin.Forms</th>
   </tr>
   <tr>
     <td align="right"><b>Android</b></td>
