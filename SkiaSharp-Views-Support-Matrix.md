@@ -18,8 +18,8 @@
     <td align="center">✔️<br/><code>SKCanvasView</code><br/><code>SKSurfaceView</code></td>
     <td align="center">✔️<br/><code>SKCanvasView</code></td>
     <!-- GPU -->
-    <td align="center">✔️<br/><code>SKGLTextureView</code><em>(1)</em><br/><code>SKGLSurfaceView</code><em>(1)</em></td>
-    <td align="center">✔️<br/><code>SKGLView</code><em>(1)</em></td>
+    <td align="center">✔️<br/><code>SKGLTextureView</code><br/><code>SKGLSurfaceView</code></td>
+    <td align="center">✔️<br/><code>SKGLView</code></td>
   </tr>
   <tr>
     <td align="right"><b>GTK</b></td>
@@ -37,7 +37,7 @@
     <td align="center">✔️<br/><code>SKCanvasView</code></td>
     <!-- GPU -->
     <td align="center">✔️<br/><code>SKGLView</code><br/><code>SKGLLayer</code></td>
-    <td align="center">✔️<br/><code>SKGLView</code><em>(1)</em></td>
+    <td align="center">✔️<br/><code>SKGLView</code></td>
   </tr>
   <tr>
     <td align="right"><b>macOS</b></td>
@@ -46,16 +46,16 @@
     <td align="center">✔️<br/><code>SKCanvasView</code></td>
     <!-- GPU -->
     <td align="center">✔️<br/><code>SKGLView</code><br/><code>SKGLLayer</code></td>
-    <td align="center">✔️<br/><code>SKGLView</code><em>(1)</em></td>
+    <td align="center">✔️<br/><code>SKGLView</code></td>
   </tr>
   <tr>
     <td align="right"><b>Tizen</b></td>
     <!-- CPU -->
-    <td align="center">✔️<br/><code>SKCanvasView</code><em>(1)</em></td>
+    <td align="center">✔️<br/><code>SKCanvasView</code></td>
     <td align="center">✔️<br/><code>SKCanvasView</code></td>
     <!-- GPU -->
-    <td align="center">✔️<br/><code>SKGLSurfaceView</code><em>(1)</em></td>
-    <td align="center">✔️<br/><code>SKGLView</code><em>(1)</em></td>
+    <td align="center">✔️<br/><code>SKGLSurfaceView</code></td>
+    <td align="center">✔️<br/><code>SKGLView</code></td>
   </tr>
   <tr>
     <td align="right"><b>tvOS</b></td>
@@ -103,8 +103,3 @@
     <td align="center">🔜<br/><em>(coming soon)</em></td>
   </tr>
 </table>
-
-
-## Notes
-
-_(1)_ Supports a render loop
