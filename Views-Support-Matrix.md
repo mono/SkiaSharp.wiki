@@ -15,10 +15,10 @@
   <tr>
     <td align="right"><b>Android</b></td>
     <!-- CPU -->
-    <td align="center">✔️<br/><code>SKCanvasView</code><br/><code>SKSurfaceView</code></td>
+    <td align="center">✔️<br/><code>SKCanvasView</code><br/><code>SKSurfaceView</code><sup>1</sup></td>
     <td align="center">✔️<br/><code>SKCanvasView</code></td>
     <!-- GPU -->
-    <td align="center">✔️<br/><code>SKGLTextureView</code><br/><code>SKGLSurfaceView</code></td>
+    <td align="center">✔️<br/><code>SKGLTextureView</code><sup>1</sup><br/><code>SKGLSurfaceView</code><sup>1</sup></td>
     <td align="center">✔️<br/><code>SKGLView</code></td>
   </tr>
   <tr>
@@ -72,7 +72,7 @@
     <td align="center">✔️<br/><code>SKXamlCanvas</code></td>
     <td align="center">✔️<br/><code>SKCanvasView</code></td>
     <!-- GPU -->
-    <td align="center">✔️<br/><code>SKSwapChainPanel</code></td>
+    <td align="center">✔️<br/><code>SKSwapChainPanel</code><sup>1</sup></td>
     <td align="center">✔️<br/><code>SKGLView</code></td>
   </tr>
   <tr>
@@ -103,3 +103,7 @@
     <td align="center">🔜<br/><em>(coming soon)</em></td>
   </tr>
 </table>
+
+## Notes:
+
+1. Supports rendering to the view on a background thread.
