@@ -104,7 +104,7 @@
   </tr>
 </table>
 
-## Notes:
+**Notes:**
 
 1. Supports rendering to the view on a background thread.
 2. Provides a built-in render loop.
