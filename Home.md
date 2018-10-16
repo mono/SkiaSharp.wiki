@@ -5,6 +5,8 @@
   A table with all the various types of UI views that SkiaSharp supports and provides.
 * [SkiaSharp with Python](SkiaSharp-with-Python)  
   An example of using SkiaSharp with Python.
+* [SkiaSharp Native Assets for Linux](SkiaSharp-Native-Assets-for-Linux)  
+  A look at how we are supporting Linux users with a new package.
 
 ## Building SkiaSharp
 
