@@ -18,19 +18,27 @@ The overall result of this is that you will do everything as usual, but in the "
 
 Imagine a world where I (Matthew) maintain SkiaSharp, and there are 4 other great developers (John, Janet, Joe, and Jane)...
 
- - Matthew builds `SkiaSharp` and a binary for Ubuntu 16.
- - John builds an Ubuntu app and includes the `SkiaSharp` and `SkiaSharp.NativeAssets.Linux` packages. John is very happy.
- - Janet builds an Alpine app and includes `SkiaSharp` and her custom build of `libSkiaSharp.so`. Janet is not as happy as John. Janet has SKILLZ and can build for Alpine.
- - Joe is a great guy. Joe likes community. Joe likes Alpine Linux. Joe builds `libSkiaSharp.so` for Alpine. Joe creates a new NuGet package (`JoesCodes.SkiaSharp.NativeAssets.Alpine`) that just contains the Alpine binary.
- - Jane is also building for Alpine. Jane uses the `JoesCodes.SkiaSharp.NativeAssets.Alpine` package. Jane is happy.
- - Matthew has a look at `JoesCodes.SkiaSharp.NativeAssets.Alpine` and sees **1 million downloads**! Matthew is blown away. Matthew knows everyone is using Alpine. Matthew has a chat to Big Boss: "We NEED Alpine". Big Boss has a look. Big Boss agrees. Matthew builds for Alpine and adds it to the `SkiaSharp.NativeAssets.Linux` package. Everyone is happy.
- - Janet and Jane now have options: use "official" or use "community". Janet is very happy. Jane is very happy.
-    - Janet is Matthew's friend. Janet decides to use `SkiaSharp.NativeAssets.Linux`. Janet and Matthew are happy.
-    - Jane is happy with `JoesCodes.SkiaSharp.NativeAssets.Alpine`. Jane is Joe's friend. Jane does not change.
- - Joe also has options: keep independent and free, or, update `JoesCodes.SkiaSharp.NativeAssets.Alpine` to be an empty shell package with a dependency.
-    - Joe decides to update to depend on Matthew.
-       - Janet updates. Janet is happy.
-       - Jane updates. Jane gets the new package that gets Matthew's build. Jane is happy.
-    - Joe stays free and builds the next version.
-       - Janet updates. Janet is happy.
-       - Jane updates. Jane gets Joe's new package. Jane is happy.
+#### Stage 1
+
+ - **Matthew** builds `SkiaSharp` and a binary for Ubuntu 16.
+ - **John** builds an Ubuntu app and includes the `SkiaSharp` and `SkiaSharp.NativeAssets.Linux` packages. John is very happy.
+ - **Janet** builds an Alpine app and includes `SkiaSharp` and her custom build of `libSkiaSharp.so`. Janet is not as happy as John. Janet has SKILLZ and can build for Alpine.
+ - **Joe** is a great guy. Joe likes community. Joe likes Alpine Linux. Joe builds `libSkiaSharp.so` for Alpine. Joe creates a new NuGet package (`JoesCodes.SkiaSharp.NativeAssets.Alpine`) that just contains the Alpine binary.
+ - **Jane** is also building for Alpine. Jane uses the `JoesCodes.SkiaSharp.NativeAssets.Alpine` package. Jane is happy.
+
+#### Stage 2
+
+ - **Matthew** has a look at `JoesCodes.SkiaSharp.NativeAssets.Alpine` and sees **1 million downloads**! Matthew is blown away. Matthew knows everyone is using Alpine. Matthew has a chat to Big Boss: "We NEED Alpine". Big Boss has a look. Big Boss agrees. Matthew builds for Alpine and adds it to the `SkiaSharp.NativeAssets.Linux` package. Everyone is happy.
+
+#### Stage 3
+
+ - **Janet** and **Jane** now have options: use "official" or use "community". Janet is very happy. Jane is very happy.
+    - **Janet** is Matthew's friend. Janet decides to use `SkiaSharp.NativeAssets.Linux`. Janet and Matthew are happy.
+    - **Jane** is happy with `JoesCodes.SkiaSharp.NativeAssets.Alpine`. Jane is Joe's friend. Jane does not change.
+ - **Joe** also has options: keep independent and free, or, update `JoesCodes.SkiaSharp.NativeAssets.Alpine` to be an empty shell package with a dependency.
+    - **Joe** decides to update to depend on Matthew.
+       - **Janet** updates. Janet is happy.
+       - **Jane** updates. Jane gets the new package that gets Matthew's build. Jane is happy.
+    - **Joe** stays free and builds the next version.
+       - **Janet** updates. Janet is happy.
+       - **Jane** updates. Jane gets Joe's new package. Jane is happy.
