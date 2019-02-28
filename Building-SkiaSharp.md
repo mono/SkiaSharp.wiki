@@ -15,6 +15,13 @@ In many cases, you just want to fix a bug in the managed code. If this is the ca
 **Windows Dependencies:**
  - Windows 10
  - Visual Studio 2017+
+    - .NET desktop development
+    - Universal Windows Platform development
+       - Windows SDK 10.0.16299
+       - Windows SDK 10.0.10240
+    - Mobile development with .NET
+       - Android SDK platform for API level 19
+    - .NET Core cross-platform development
 
 Before downloading the bits from CI, you need to determine what is the build ID for the latest of the branch you are building. The location of the CI is on Azure DevOps: https://dev.azure.com/xamarin/public/_build?definitionId=4
 
