@@ -13,14 +13,14 @@ Once the source is on your machine, you can get started with building. There are
 In many cases, you just want to fix a bug in the managed code. If this is the case, you can just download the native bits from CI, and then work from there. 
 
 **Windows Dependencies:**
- - Windows 10
+ - Windows 10 Fall Creators Update _(build 16299 / version 1709)_
  - Visual Studio 2017+
     - .NET desktop development
     - Universal Windows Platform development
        - Windows SDK 10.0.16299
        - Windows SDK 10.0.10240
     - Mobile development with .NET
-       - Android SDK platform for API level 19
+       - Android SDK platform for API level 19 _(KitKat / version 4.4)_
     - .NET Core cross-platform development
 
 Before downloading the bits from CI, you need to determine what is the build ID for the latest of the branch you are building. The location of the CI is on Azure DevOps: https://dev.azure.com/xamarin/public/_build?definitionId=4
