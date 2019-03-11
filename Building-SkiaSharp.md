@@ -2,6 +2,7 @@
 
  * [Preparation](#preparation)
  * [Managed-Only Building](#Building-SkiaSharp#managed-only-building)
+    * [Dependencies](#dependencies)
     * [Preparation](#preparation-1)
     * [Making Changes](#making-changes)
     * [Building](#building)
@@ -21,6 +22,8 @@ Once the source is on your machine, you can get started with building. There are
 ## Managed-Only Building
 
 In many cases, you just want to fix a bug in the managed code. If this is the case, you can just download the native bits from CI, and then work from there. 
+
+### Dependencies
 
 **Windows Dependencies:**
  - Windows 10 Fall Creators Update _(build 16299 / version 1709)_
@@ -59,3 +62,11 @@ Once you are finished making changes, you can run the `tests` target and make su
 > .\bootstrapper.ps1 -t everything --skipExternals=all
 ```
 
+## Native & Managed Building
+
+### Dependencies
+
+In addition to a few extra dependencies, the [Managed-Only build dependencies](#dependencies) are still required.
+
+**Windows Dependencies:**
+ * Puthon 2.7
