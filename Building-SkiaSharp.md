@@ -69,5 +69,8 @@ Once you are finished making changes, you can run the `tests` target and make su
 In addition to a few extra dependencies, the [Managed-Only build dependencies](#dependencies) are still required.
 
 **Windows Dependencies:**
- * [Managed-Only build dependencies](#dependencies)
- * [Python 2.7](https://www.python.org/downloads/)
+ - [Managed-Only build dependencies](#dependencies)
+ - [Python 2.7](https://www.python.org/downloads/) _(in the `PATH` or `PYTHON_EXE` environment variable)_
+ - [Visual Studio 2017+](https://visualstudio.microsoft.com/vs/)
+    - Windows desktop development with C++
+
