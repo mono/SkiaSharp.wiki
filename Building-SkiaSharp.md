@@ -27,7 +27,7 @@ In many cases, you just want to fix a bug in the managed code. If this is the ca
 
 **Windows Dependencies:**
  - Windows 10 Fall Creators Update _(build 16299 / version 1709)_
- - Visual Studio 2017+
+ - [Visual Studio 2017+](https://visualstudio.microsoft.com/vs/)
     - .NET desktop development
        - .NET Framework 4.7 SDK
        - .NET Framework 4.7 targeting pack
@@ -69,4 +69,5 @@ Once you are finished making changes, you can run the `tests` target and make su
 In addition to a few extra dependencies, the [Managed-Only build dependencies](#dependencies) are still required.
 
 **Windows Dependencies:**
- * Puthon 2.7
+ * [Managed-Only build dependencies](#dependencies)
+ * [Python 2.7](https://www.python.org/downloads/)
