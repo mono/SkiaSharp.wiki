@@ -1,3 +1,6 @@
+
+## Preparation
+
 Building a complete SkiaSharp is actually pretty simple, you just need to install a few dependencies. 
 
 To get started with any type of development, you will have to fork and then clone SkiaSharp. If you are not going to be making changes, you can clone the main repository:
