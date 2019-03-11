@@ -32,8 +32,8 @@ In many cases, you just want to fix a bug in the managed code. If this is the ca
        - .NET Framework 4.7 SDK
        - .NET Framework 4.7 targeting pack
     - Universal Windows Platform development
-       - Windows SDK 10.0.16299
-       - Windows SDK 10.0.10240
+       - Windows 10 SDK (10.0.16299)
+       - Windows 10 SDK (10.0.10240)
     - Mobile development with .NET
        - Android SDK platform for API level 19 _(KitKat / version 4.4)_
     - .NET Core cross-platform development
@@ -72,5 +72,7 @@ In addition to a few extra dependencies, the [Managed-Only build dependencies](#
  - [Managed-Only build dependencies](#dependencies)
  - [Python 2.7](https://www.python.org/downloads/) _(in the `PATH` or `PYTHON_EXE` environment variable)_
  - [Visual Studio 2017+](https://visualstudio.microsoft.com/vs/)
-    - Windows desktop development with C++
+    - Desktop development with C++
+       - Windows 10 SDK (10.0.16299)
+       - Windows 10 SDK (10.0.10240)
 
