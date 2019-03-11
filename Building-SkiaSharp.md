@@ -25,6 +25,8 @@ In many cases, you just want to fix a bug in the managed code. If this is the ca
        - Android SDK platform for API level 19 _(KitKat / version 4.4)_
     - .NET Core cross-platform development
 
+### Preparation
+
 Before downloading the bits from CI, you need to determine what is the build ID for the latest of the branch you are building. The location of the CI is on Azure DevOps: https://dev.azure.com/xamarin/public/_build?definitionId=4
 
 Typically, you would be working on the master branch, so you can filter by that branch and successful builds. Once you have a build ID, you can run the bootstrapper to download and extract the files:
@@ -33,9 +35,13 @@ Typically, you would be working on the master branch, so you can filter by that 
 > .\bootstrapper.ps1 -t externals-download --azureBuildId=<build-id>
 ```
 
+### Making Changes
+
 Once that is complete, you should be able to now start working on some code. You can open the `source/SkiaSharpSource.sln` solution (or one of the platform variants) and start making changes. If you are going to be working with unit tests, or don't need to work on all the platform projects, you can open the `tests/SkiaSharp.Desktop.Tests/SkiaSharp.Desktop.Tests.sln` solution.
 
 The **`SkiaSharpSource.sln`** solution is primarily for working with platform-specific bits, and then you can compile to make sure everything is working. The **`SkiaSharp.Desktop.Tests.sln`** solution is for testing that changes to the API are still working as expected.
+
+### Building
 
 Once you are finished making changes, you can run the `tests` target and make sure that the tests will pass on CI. There is also the `samples` and `nuget` targets. By adding the `--skipExternals=all` argument, you can let the bootstrapper know that it should _not_ build any native bits, but rather use the bits that were downloaded.
 
