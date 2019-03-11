@@ -35,7 +35,7 @@ Typically, you would be working on the master branch, so you can filter by that 
 
 Once that is complete, you should be able to now start working on some code. You can open the `source/SkiaSharpSource.sln` solution (or one of the platform variants) and start making changes. If you are going to be working with unit tests, or don't need to work on all the platform projects, you can open the `tests/SkiaSharp.Desktop.Tests/SkiaSharp.Desktop.Tests.sln` solution.
 
-The `SkiaSharpSource.sln` solution is primarily for working with platform-specific bits, and then you can compile to make sure everything is working. The `SkiaSharp.Desktop.Tests.sln` solution is for testing that changes to the API are still working as expected.
+The **`SkiaSharpSource.sln`** solution is primarily for working with platform-specific bits, and then you can compile to make sure everything is working. The **`SkiaSharp.Desktop.Tests.sln`** solution is for testing that changes to the API are still working as expected.
 
 Once you are finished making changes, you can run the `tests` target and make sure that the CI will pass. The `--skipExternals=all` argument lets the bootstrapper know that it should _not_ build any native bits, but rather use the bits that were downloaded.
 
