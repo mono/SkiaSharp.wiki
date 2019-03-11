@@ -37,9 +37,9 @@ Once that is complete, you should be able to now start working on some code. You
 
 The **`SkiaSharpSource.sln`** solution is primarily for working with platform-specific bits, and then you can compile to make sure everything is working. The **`SkiaSharp.Desktop.Tests.sln`** solution is for testing that changes to the API are still working as expected.
 
-Once you are finished making changes, you can run the `tests` target and make sure that the CI will pass. The `--skipExternals=all` argument lets the bootstrapper know that it should _not_ build any native bits, but rather use the bits that were downloaded.
+Once you are finished making changes, you can run the `tests` target and make sure that the tests will pass on CI. There is also the `samples` and `nuget` targets. By adding the `--skipExternals=all` argument, you can let the bootstrapper know that it should _not_ build any native bits, but rather use the bits that were downloaded.
 
 ```
-> .\bootstrapper.ps1 -t tests --skipExternals=all
+> .\bootstrapper.ps1 -t everything --skipExternals=all
 ```
 
