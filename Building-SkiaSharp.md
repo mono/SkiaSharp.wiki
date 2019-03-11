@@ -16,6 +16,8 @@ In many cases, you just want to fix a bug in the managed code. If this is the ca
  - Windows 10 Fall Creators Update _(build 16299 / version 1709)_
  - Visual Studio 2017+
     - .NET desktop development
+       - .NET Framework 4.7 SDK
+       - .NET Framework 4.7 targeting pack
     - Universal Windows Platform development
        - Windows SDK 10.0.16299
        - Windows SDK 10.0.10240
