@@ -1,3 +1,10 @@
+## Table of Contents
+
+ * [Preparation](#preparation)
+ * [Managed-Only Building](#Building-SkiaSharp#managed-only-building)
+    * [Preparation](#preparation-1)
+    * [Making Changes](#making-changes)
+    * [Building](#building)
 
 ## Preparation
 
