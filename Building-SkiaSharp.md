@@ -88,9 +88,10 @@ In addition to a few extra dependencies, the [Managed-Only build dependencies](#
        - Android NDK r15+ or [manually](https://developer.android.com/ndk/downloads)
           - Make sure the path to the root is in the `ANDROID_NDK_ROOT` or `ANDROID_NDK_HOME` environment variables.
  - [Tizen Studio 2.4+ (either the IDE or the CLI)](https://developer.tizen.org/development/tizen-studio/download)
-    - Install the `MOBILE-4.0` and `MOBILE-4.0-NativeAppDevelopment` packages if using the CLI
-    - Install the ``
+    - Using CLI: Install the `MOBILE-4.0` and `MOBILE-4.0-NativeAppDevelopment` packages
+    - Using IDE: Install the `4.0 Mobile` | `Native app. development (IDE)`
     - Make sure the root is in the `TIZEN_STUDIO_HOME` environment variable, or at `~/tizen-studio`.
+    - Tizen Studio requires Java 8/9/10 to be installed and available in the `PATH` environment variable.
 
 
 ## Generating Documentation
