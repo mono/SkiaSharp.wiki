@@ -73,7 +73,7 @@ In addition to a few extra dependencies, the [Managed-Only build dependencies](#
 
 **Windows Dependencies:**
  - [Managed-Only build dependencies](#dependencies)
- - [Python 2.7](https://www.python.org/downloads/) _(in the `PATH` or `PYTHON_EXE` environment variable)_
+ - [Python 2.7](https://www.python.org/downloads/) _(in the `PATH` environment variable)_
  - [Visual Studio 2017+](https://visualstudio.microsoft.com/vs/)
     - Desktop development with C++
        - Windows 10 SDK (10.0.16299)
