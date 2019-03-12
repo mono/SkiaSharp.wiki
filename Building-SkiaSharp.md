@@ -73,7 +73,8 @@ In addition to a few extra dependencies, the [Managed-Only build dependencies](#
 
 **Windows Dependencies:**
  - [Managed-Only build dependencies](#dependencies)
- - [Python 2.7](https://www.python.org/downloads/) _(in the `PATH` environment variable)_
+ - [Python 2.7](https://www.python.org/downloads/)
+    - Make sure the path to `python` is in the `PATH` environment variable, or the full path to `python` is in the `PYTHON_EXE` environment variable.
  - [Visual Studio 2017+](https://visualstudio.microsoft.com/vs/)
     - Desktop development with C++
        - Windows 10 SDK (10.0.16299)
@@ -85,4 +86,6 @@ In addition to a few extra dependencies, the [Managed-Only build dependencies](#
        - Visual C++ compilers and libraries for ARM64
        - Visual C++ runtime for UWP
        - Android NDK (r15+) or [manually](https://developer.android.com/ndk/downloads)
+          - Make sure the path to the root is in the `ANDROID_NDK_ROOT` or `ANDROID_NDK_HOME` environment variables.
  - [Tizen Studio (either the IDE or the CLI)](https://developer.tizen.org/development/tizen-studio/download)
+    - Make sure the root is in the `TIZEN_STUDIO_HOME` environment variable, or at `~/tizen-studio`.
