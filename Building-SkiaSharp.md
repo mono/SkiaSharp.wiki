@@ -6,6 +6,7 @@
     * [Preparation](#preparation-1)
     * [Making Changes](#making-changes)
     * [Building](#building)
+ * [Native Building](#native-building)
 
 ## Preparation
 
@@ -29,14 +30,15 @@ In many cases, you just want to fix a bug in the managed code. If this is the ca
  - Windows 10 Fall Creators Update _(build 16299 / version 1709)_
  - [Visual Studio 2017+](https://visualstudio.microsoft.com/vs/)
     - .NET desktop development
-       - .NET Framework 4.7 SDK
-       - .NET Framework 4.7 targeting pack
     - Universal Windows Platform development
        - Windows 10 SDK (10.0.16299)
        - Windows 10 SDK (10.0.10240)
     - Mobile development with .NET
        - Android SDK platform for API level 19 _(KitKat / version 4.4)_
     - .NET Core cross-platform development
+    - Individual components
+       - .NET Framework 4.7 SDK
+       - .NET Framework 4.7 targeting pack
 
 ### Preparation
 
@@ -62,7 +64,7 @@ Once you are finished making changes, you can run the `tests` target and make su
 > .\bootstrapper.ps1 -t everything --skipExternals=all
 ```
 
-## Native & Managed Building
+## Native Building
 
 ### Dependencies
 
@@ -77,5 +79,7 @@ In addition to a few extra dependencies, the [Managed-Only build dependencies](#
        - Windows 10 SDK (10.0.10240)
        - Windows 8.1 SDK and UCRT SDK
        - VC++ 2015.3 v14.00 (v140) toolset for desktop
-
-
+    - Individual components
+       - Visual C++ compilers and libraries for ARM
+       - Visual C++ compilers and libraries for ARM64
+       - Visual C++ runtime for UWP
