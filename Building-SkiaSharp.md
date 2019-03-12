@@ -84,3 +84,5 @@ In addition to a few extra dependencies, the [Managed-Only build dependencies](#
        - Visual C++ compilers and libraries for ARM
        - Visual C++ compilers and libraries for ARM64
        - Visual C++ runtime for UWP
+       - Android NDK (r15+) or [manually](https://developer.android.com/ndk/downloads)
+ - [Tizen Studio (either the IDE or the CLI)](https://developer.tizen.org/development/tizen-studio/download)
