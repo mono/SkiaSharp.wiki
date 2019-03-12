@@ -7,6 +7,7 @@
     * [Making Changes](#making-changes)
     * [Building](#building)
  * [Native Building](#native-building)
+    * [Dependencies](#dependencies-1)
 
 ## Preparation
 
