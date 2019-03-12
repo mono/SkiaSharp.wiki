@@ -76,4 +76,6 @@ In addition to a few extra dependencies, the [Managed-Only build dependencies](#
        - Windows 10 SDK (10.0.16299)
        - Windows 10 SDK (10.0.10240)
        - Windows 8.1 SDK and UCRT SDK
+       - VC++ 2015.3 v14.00 (v140) toolset for desktop
+
 
