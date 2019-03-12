@@ -85,9 +85,9 @@ In addition to a few extra dependencies, the [Managed-Only build dependencies](#
        - Visual C++ compilers and libraries for ARM
        - Visual C++ compilers and libraries for ARM64
        - Visual C++ runtime for UWP
-       - Android NDK (r15+) or [manually](https://developer.android.com/ndk/downloads)
+       - Android NDK r15+ or [manually](https://developer.android.com/ndk/downloads)
           - Make sure the path to the root is in the `ANDROID_NDK_ROOT` or `ANDROID_NDK_HOME` environment variables.
- - [Tizen Studio (either the IDE or the CLI)](https://developer.tizen.org/development/tizen-studio/download)
+ - [Tizen Studio 2.4+ (either the IDE or the CLI)](https://developer.tizen.org/development/tizen-studio/download)
     - Install the `MOBILE-4.0` and `MOBILE-4.0-NativeAppDevelopment` packages if using the CLI
     - Install the ``
     - Make sure the root is in the `TIZEN_STUDIO_HOME` environment variable, or at `~/tizen-studio`.
