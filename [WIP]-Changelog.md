@@ -2,7 +2,7 @@
 
 Preview Feed: https://nugetized.blob.core.windows.net/skiasharp-eap/index.json
 
-> Current prerelease: `1.68.1-rc.153`
+> Current prerelease: `-rc.153`
 
 ## Major Fixes
 
