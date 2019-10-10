@@ -2,6 +2,8 @@
 
 Preview Feed: https://nugetized.blob.core.windows.net/skiasharp-eap/index.json
 
+> Current prerelease: `1.68.1-rc.153`
+
 ## Major Fixes
 
 This version adds a few new members and types, but the core focus was on resolving some larger memory-related issues. This release hopes to fix several cases where incorrect memory usage resulted in a crash or undefined behavior.
