@@ -16,4 +16,6 @@
   Steps on how to add a new API to SkiaSharp.
 * [Release Checklist](Release-Checklist)  
   The steps needed to verify that a SkiaSharp release is ready to go out the door.
+* [Writing Docs](Writing-Docs)  
+  The steps to set up for editing the API docs.
   
