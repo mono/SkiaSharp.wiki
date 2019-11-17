@@ -43,7 +43,13 @@ In many cases, you just want to fix a bug in the managed code. If this is the ca
 
 ### Preparation
 
-Before downloading the bits from CI, you need to determine what is the build ID for the latest of the branch you are building. The location of the CI is on Azure DevOps: https://dev.azure.com/xamarin/public/_build?definitionId=4
+The latest master build bits can be downloaded by running the `externals-download` target:
+
+```
+> .\bootstrapper.ps1 -t externals-download
+```
+
+If you need a specific build, you can specify the build ID from DevOps: https://dev.azure.com/xamarin/public/_build?definitionId=4
 
 Typically, you would be working on the master branch, so you can filter by that branch and successful builds. Once you have a build ID, you can run the bootstrapper to download and extract the files:
 
