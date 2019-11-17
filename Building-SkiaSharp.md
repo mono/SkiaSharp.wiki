@@ -1,7 +1,7 @@
 ## Table of Contents
 
  * [Preparation](#preparation)
- * [Managed-Only Building](#Building-SkiaSharp#managed-only-building)
+ * [Managed-Only Building](#managed-only-building)
     * [Dependencies](#dependencies)
     * [Preparation](#preparation-1)
     * [Making Changes](#making-changes)
