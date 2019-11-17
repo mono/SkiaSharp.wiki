@@ -103,6 +103,6 @@ In addition to a few extra dependencies, the [Managed-Only build dependencies](#
 ## Generating Documentation
 
 ```
-.\bootstrapper.ps1 -t docs-download-output --azureBuildId=<build-id>
+.\bootstrapper.ps1 -t docs-download-output [--azureBuildId=<build-id>]
 .\bootstrapper.ps1 -t update-docs
 ```
