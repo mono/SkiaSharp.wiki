@@ -2,6 +2,8 @@
 
 Preview Feed: https://nugetized.blob.core.windows.net/skiasharp-eap/index.json
 
+Changes: https://github.com/mono/SkiaSharp/compare/v1.68.0...master
+
 > Current prerelease: `-rc.172`
 
 ## Major Fixes
