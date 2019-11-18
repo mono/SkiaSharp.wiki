@@ -2,7 +2,7 @@
 
 Preview Feed: https://nugetized.blob.core.windows.net/skiasharp-eap/index.json
 
-> Current prerelease: `-rc.170`
+> Current prerelease: `-rc.172`
 
 ## Major Fixes
 
