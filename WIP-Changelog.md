@@ -36,6 +36,7 @@ This version adds several new members and types, but the core focus was on resol
  - Added bindings for creating a `SKShader` from a `SKPicture` **[[@alexandrvslv](https://github.com/alexandrvslv)]**
  - Resolved an issue where the incorrect version of the native library was copied into the output of a Full Framework Xamarin.Mac app
  - Fixed a bug with Android emulators and incorrect colors **[[@inforithmics](https://github.com/inforithmics)]**
+ - Improved stability of `SKSwapChainPanel` on UWP
 
 ### Maintainence
 
