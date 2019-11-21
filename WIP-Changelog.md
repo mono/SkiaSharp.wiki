@@ -131,8 +131,8 @@ All the samples that have been built and tested for this version of SkiaSharp ca
 [mono-skia]: https://github.com/mono/skia
 [build-linux]: https://github.com/mono/SkiaSharp/wiki/Building-on-Linux
 [code-diff]: https://github.com/mono/SkiaSharp/compare/v1.68.0...v1.68.1
-[project]: https://github.com/mono/SkiaSharp/projects/18
-[milestone]: https://github.com/mono/SkiaSharp/milestone/30
+[project]: https://github.com/mono/SkiaSharp/projects/27
+[milestone]: https://github.com/mono/SkiaSharp/milestone/31`
 [nuget-skiasharp]: https://www.nuget.org/packages/SkiaSharp/1.68.1
 [nuget-views]: https://www.nuget.org/packages/SkiaSharp.Views/1.68.1
 [nuget-forms]: https://www.nuget.org/packages/SkiaSharp.Views.Forms/1.68.1
