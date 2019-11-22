@@ -49,7 +49,7 @@ This version adds several new members and types, but the core focus was on resol
 
 ### Links
 
-[NuGet][nuget-skiasharp] **|** [Code Diff][code-diff] **|** [Project][project] **|** [Milestone][milestone] **|** [Changelog][change-skiasharp] **|** [CI][ci]
+[NuGet][nuget-skiasharp] **|** [Code Diff][code-diff] **|** [Project][project] **|** [Milestone][milestone] **|** [Changelog][change-skiasharp] **|** [CI][ci] **|** [Release CI][release-ci]
 
 ## SkiaSharp.Views
 
@@ -138,7 +138,8 @@ All the samples that have been built and tested for this version of SkiaSharp ca
 [nuget-forms]: https://www.nuget.org/packages/SkiaSharp.Views.Forms/1.68.1
 [nuget-harfbuzz]: https://www.nuget.org/packages/HarfBuzzSharp/2.6.1
 [nuget-skiaharf]: https://www.nuget.org/packages/SkiaSharp.HarfBuzz/1.68.1
-[ci]: https://dev.azure.com/xamarin/public/_build/results?buildId=9985
+[ci]: https://dev.azure.com/xamarin/public/_build/results?buildId=10175
+[release-ci]: https://dev.azure.com/devdiv/DevDiv/_build/results?buildId=3265478
 [change-skiasharp]: changelogs/SkiaSharp/1.68.1
 [change-views]: changelogs/SkiaSharp.Views/1.68.1
 [change-forms]: changelogs/SkiaSharp.Views.Forms/1.68.1
