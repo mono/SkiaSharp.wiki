@@ -109,11 +109,15 @@ This package also adds some extension methods to `SKCanvas` to make drawing shap
 
 [NuGet][nuget-skiaharf] **|** [Changelog][change-skiaharf]
 
-## Linux _(preview)_
+## Linux
 
 Because we love everyone in the Linux world just as well as the Microsoft and the Xamarin worlds, we have also included some pre-built Linux native binaries in a new, separate package (see #312):
 
 > `SkiaSharp.NativeAssets.Linux`
+
+If you happen to be on an environment that does not have the ability to install any of the required dependencies, such as FontConfig, you can also try out the build that does not have any dependencies other that the core system libraries:
+
+> `SkiaSharp.NativeAssets.Linux.NoDependencies`
 
 At the current time, it just contains a Ubuntu 16.04 amd64 build that should work on most Debian-based Linux distributions. More builds can be requested by leaving a comment on #453.
 
