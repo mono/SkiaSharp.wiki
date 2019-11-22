@@ -2,9 +2,9 @@
 
 Preview Feed: https://nugetized.blob.core.windows.net/skiasharp-eap/index.json
 
-Changes: https://github.com/mono/SkiaSharp/compare/v1.68.0...master
+Changes: https://github.com/mono/SkiaSharp/compare/v1.68.1...master
 
-> Current prerelease: `-rc.172`
+> Current prerelease: `none`
 
 ## SkiaSharp
 
@@ -14,38 +14,16 @@ A cross-platform 2D graphics API for .NET platforms based on Google's Skia Graph
 
 This version adds several new members and types, but the core focus was on resolving some larger memory-related issues. This release hopes to fix several cases where incorrect memory usage resulted in a crash or undefined behavior.
 
- - Improved the performance and reliability of managed-native interop for delegates (removed an intermediate dictionary)
- - Fixed several issues with static instances of native objects being accidentally destroyed
- - Fixed several invalid memory operations in the managed-native interop
- - Improved the performance vastly by switching to using Clang on Win32
+ - none
 
 
 ### Changes
 
- - Added a new NuGet package for Linux that does not require libfontconfig (or any dependencies): `SkiaSharp.NativeAssets.Linux.NoDependencies`
- - Improved the performance of the wrapped managed streams (removed an intermediate dictionary)
- - Added overloads and members that accept and return `Span<T>` in addition to the existing `byte[]` or `IntPtr`
- - Added bindings for `SKDrawable` and related operations **[[@charlenni](https://github.com/charlenni)]**
- - Added several APIs to enhance the features of colorspaces (`SKColorSpace` and related types and members)
- - Fixed an issue where the underlying stream of an open `SKDocument` would be destroyed before the document is closed
- - Fixed an issue where typefaces did not release managed streams
- - Added more members to `SKRegion` **[[@vexx32x](https://github.com/vexx32x)]**
- - Added more members to `SKPaint` and `SKMatrix` **[[@MarchingCube](https://github.com/MarchingCube)]**
- - Additional APIs in a few places
- - Added bindings for `SKRunBuffer`, `SKHorizontalRunBuffer` and `SKPositionedRunBuffer` to greatly enhance the usefulness of `SKTextBlob` and `SKTextBlobBuilder`
- - Added bindings for creating a `SKShader` from a `SKPicture` **[[@alexandrvslv](https://github.com/alexandrvslv)]**
- - Resolved an issue where the incorrect version of the native library was copied into the output of a Full Framework Xamarin.Mac app
- - Fixed a bug with Android emulators and incorrect colors **[[@inforithmics](https://github.com/inforithmics)]**
- - Improved stability of `SKSwapChainPanel` on UWP
+ - none
 
 ### Maintainence
 
- - Docs moved to a new repository [SkiaSharp-API-docs](https://github.com/mono/SkiaSharp-API-docs)
- - Improving the build scripts **[[@danien](https://github.com/danien)]**
- - The p/invoke layer is now generated along with most of the structs and enums
- - Using more modern code conventions to reduce complexity and boilerplate
- - Added more tests for corner cases
- - Other docs changes **[[@HankiDesign](https://github.com/HankiDesign)]**
+ - none
 
 ### Links
 
@@ -57,14 +35,7 @@ A set of pre-prepared UI views, panels and surfaces for drawing. One of these vi
 
 ### Changes
 
- - Split the SkiaSharp.Views package into separate ones for WPF, Windows Forms, GTK# 3 so that they can be used with .NET Core 3.0:
-    - `SkiaSharp.Views.Gtk2` for GTK# 2
-    - `SkiaSharp.Views.Gtk3` for GTK# 3
-    - `SkiaSharp.Views.WPF` for WPF _(both .NET Framework and .NET Core)_
-    - `SkiaSharp.Views.WindowsForms` for System.Windows.Forms _(both .NET Framework and .NET Core)_
-    - `SkiaSharp.Views.Desktop.Common` _(base package for `SkiaSharp.Views.WPF` and `SkiaSharp.Views.WindowsForms`)_
- - Added initial support for GTK# 3 with `SKDrawingArea`
- - Fixed an issue with convertion from a `System.Drawing.Bitmap` to `SKPixmap` **[[@Odirb](https://github.com/Odirb)]**
+ - none
 
 ### Links
 
@@ -76,9 +47,7 @@ A set of pre-prepared views for Xamarin.Forms, for fully cross-platform drawing 
 
 ### Changes
 
- - Initial support for WPF apps with Xamarin.Forms in the `SkiaSharp.Views.Forms.WPF` NuGet
- - Updated the version of Xamarin.Forms to v4.x
- - Added support for the mouse wheel on both `SKCanvasView` and `SKGLView` **[[@charlenni](https://github.com/charlenni)]**
+ - none
 
 ### Links
 
@@ -90,10 +59,7 @@ A library for text shaping, which is the process of converting Unicode text to g
 
 ### Changes
 
- - Update HarfBuzzSharp to harfbuzz 2.6.1 **[[@Gillibald](https://github.com/Gillibald)]**
- - Added many, many new harfbuzz new APIs to finally make a complete harfbuzz binding **[[@Gillibald](https://github.com/Gillibald)]**
- - Added overloads and members that accept and return `Span<T>` in addition to the existing `byte[]` or `IntPtr` **[[@Gillibald](https://github.com/Gillibald)]**
- - Resolved an issue where the incorrect version of the native library was copied into the output of a Full Framework Xamarin.Mac app
+ - none
 
 ### Links
 
@@ -104,6 +70,10 @@ A library for text shaping, which is the process of converting Unicode text to g
 Support for text shaping using the HarfBuzz text shaping library. This package adds the `SKShaper` type that can shape a string, returning the codepoints and their positions.
 
 This package also adds some extension methods to `SKCanvas` to make drawing shaped text easier. These methods include `DrawShapedText` and it's overloads.
+
+### Changes
+
+ - none
 
 ### Links
 
@@ -134,18 +104,18 @@ All the samples that have been built and tested for this version of SkiaSharp ca
 
 [mono-skia]: https://github.com/mono/skia
 [build-linux]: https://github.com/mono/SkiaSharp/wiki/Building-on-Linux
-[code-diff]: https://github.com/mono/SkiaSharp/compare/v1.68.0...v1.68.1
-[project]: https://github.com/mono/SkiaSharp/projects/27
-[milestone]: https://github.com/mono/SkiaSharp/milestone/31`
-[nuget-skiasharp]: https://www.nuget.org/packages/SkiaSharp/1.68.1
-[nuget-views]: https://www.nuget.org/packages/SkiaSharp.Views/1.68.1
-[nuget-forms]: https://www.nuget.org/packages/SkiaSharp.Views.Forms/1.68.1
-[nuget-harfbuzz]: https://www.nuget.org/packages/HarfBuzzSharp/2.6.1
-[nuget-skiaharf]: https://www.nuget.org/packages/SkiaSharp.HarfBuzz/1.68.1
-[ci]: https://dev.azure.com/xamarin/public/_build/results?buildId=10175
-[release-ci]: https://dev.azure.com/devdiv/DevDiv/_build/results?buildId=3265478
-[change-skiasharp]: changelogs/SkiaSharp/1.68.1
-[change-views]: changelogs/SkiaSharp.Views/1.68.1
-[change-forms]: changelogs/SkiaSharp.Views.Forms/1.68.1
-[change-harfbuzz]: changelogs/HarfBuzzSharp/2.6.1
-[change-skiaharf]: changelogs/SkiaSharp.HarfBuzz/1.68.1
+[code-diff]: https://github.com/mono/SkiaSharp/compare/v1.68.1...VERSION
+[project]: https://github.com/mono/SkiaSharp/projects/ID
+[milestone]: https://github.com/mono/SkiaSharp/milestone/ID
+[nuget-skiasharp]: https://www.nuget.org/packages/SkiaSharp/VERSION
+[nuget-views]: https://www.nuget.org/packages/SkiaSharp.Views/VERSION
+[nuget-forms]: https://www.nuget.org/packages/SkiaSharp.Views.Forms/VERSION
+[nuget-harfbuzz]: https://www.nuget.org/packages/HarfBuzzSharp/VERSION
+[nuget-skiaharf]: https://www.nuget.org/packages/SkiaSharp.HarfBuzz/VERSION
+[ci]: https://dev.azure.com/xamarin/public/_build/results?buildId=VERSION
+[release-ci]: https://dev.azure.com/devdiv/DevDiv/_build/results?buildId=VERSION
+[change-skiasharp]: changelogs/SkiaSharp/VERSION
+[change-views]: changelogs/SkiaSharp.Views/VERSION
+[change-forms]: changelogs/SkiaSharp.Views.Forms/VERSION
+[change-harfbuzz]: changelogs/HarfBuzzSharp/VERSION
+[change-skiaharf]: changelogs/SkiaSharp.HarfBuzz/VERSION
