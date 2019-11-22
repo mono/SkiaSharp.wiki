@@ -22,13 +22,22 @@
     <td align="center">✔️<br/><code>SKGLView</code></td>
   </tr>
   <tr>
-    <td align="right"><b>GTK</b></td>
+    <td align="right"><b>GTK# 2</b></td>
     <!-- CPU -->
     <td align="center">✔️<br/><code>SKWidget</code></td>
-    <td align="center">🔜<br/><em>(coming soon)</em></td>
+    <td align="center">🕵️<br/><em>(under investigation)</em></td>
     <!-- GPU -->
     <td align="center">🕵️<br/><em>(under investigation)</em></td>
-    <td align="center">🔜<br/><em>(coming soon)</em></td>
+    <td align="center">🕵️<br/><em>(under investigation)</em></td>
+  </tr>
+  <tr>
+    <td align="right"><b>GTK# 3</b></td>
+    <!-- CPU -->
+    <td align="center">✔️<br/><code>SKDrawingArea</code></td>
+    <td align="center">🕵️<br/><em>(under investigation)</em></td>
+    <!-- GPU -->
+    <td align="center">🕵️<br/><em>(under investigation)</em></td>
+    <td align="center">🕵️<br/><em>(under investigation)</em></td>
   </tr>
   <tr>
     <td align="right"><b>iOS</b></td>
@@ -97,10 +106,10 @@
     <td align="right"><b>WPF</b></td>
     <!-- CPU -->
     <td align="center">✔️<br/><code>SKElement</code></td>
-    <td align="center">🔜<br/><em>(coming soon)</em></td>
+    <td align="center">✔️<br/><code>SKCanvasView</code></td>
     <!-- GPU -->
     <td align="center">❌<br/><em>(use <code>SKGLControl</code> and <code>WindowsFormsHost</code>)</em></td>
-    <td align="center">🔜<br/><em>(coming soon)</em></td>
+    <td align="center">✔️<br/><code>SKGLView</code></td>
   </tr>
 </table>
 
