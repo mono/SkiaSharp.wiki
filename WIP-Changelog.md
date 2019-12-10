@@ -4,7 +4,7 @@ Preview Feed: https://nugetized.blob.core.windows.net/skiasharp-eap/index.json
 
 Changes: https://github.com/mono/SkiaSharp/compare/v1.68.1...master
 
-> Current prerelease: `none`
+> Current prerelease: `1.68.1.1-preview.9`
 
 ## SkiaSharp
 
@@ -14,16 +14,20 @@ A cross-platform 2D graphics API for .NET platforms based on Google's Skia Graph
 
 This version adds several new members and types, but the core focus was on resolving some larger memory-related issues. This release hopes to fix several cases where incorrect memory usage resulted in a crash or undefined behavior.
 
- - none
+ - Windows Nano Server support! Standard .NET Core containers here we come!
 
 
 ### Changes
 
- - none
+ - Fixed some memory buffer overflow bugs when decoding some image files
+ - Fix memory leak with allocations **[[@daltonks](https://github.com/daltonks)]**
 
 ### Maintainence
 
- - none
+ - New logos!
+ - Making the native build steps to be separate cake files so they can be run multiple times with different arguments. This is useful when building Win32 as both Win32 and Nano server, or Linux as default Linux and no-dependency Linux.
+ - Using Ubuntu 16 and Clang 4.0 in a Docker container when building linux. As a result, we aren't building under the restricted Docker builds of DevOps.
+ - Added some code checks, such as PoliCheck to make sure we are not using bad words, CredScan to make sure we haven't got saved passwords and Component Governance to make sure we are registered with the Big List™.
 
 ### Links
 
@@ -35,7 +39,7 @@ A set of pre-prepared UI views, panels and surfaces for drawing. One of these vi
 
 ### Changes
 
- - none
+ - none so far
 
 ### Links
 
@@ -47,7 +51,7 @@ A set of pre-prepared views for Xamarin.Forms, for fully cross-platform drawing 
 
 ### Changes
 
- - none
+ - Fixed an issue where .NET Standard assemblies were being referenced instead of the platform specific assemblies
 
 ### Links
 
@@ -59,7 +63,7 @@ A library for text shaping, which is the process of converting Unicode text to g
 
 ### Changes
 
- - none
+ - Fixed an issue when marshalling strings
 
 ### Links
 
@@ -73,7 +77,7 @@ This package also adds some extension methods to `SKCanvas` to make drawing shap
 
 ### Changes
 
- - none
+ - none so far
 
 ### Links
 
