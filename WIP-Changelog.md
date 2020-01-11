@@ -2,9 +2,9 @@
 
 Preview Feed: https://nugetized.blob.core.windows.net/skiasharp-eap/index.json
 
-Changes: https://github.com/mono/SkiaSharp/compare/v1.68.1...master
+Changes: https://github.com/mono/SkiaSharp/compare/v1.68.1.1...master
 
-> Current prerelease: `1.68.1.1-preview.9`
+> Current prerelease: `1.68.2-preview.17`
 
 ## SkiaSharp
 
@@ -16,11 +16,12 @@ This version adds several new members and types, but the core focus was on resol
 
  - Windows Nano Server support! Standard .NET Core containers here we come!
 
-
 ### Changes
 
  - Fixed some memory buffer overflow bugs when decoding some image files
  - Fix memory leak with allocations **[[@daltonks](https://github.com/daltonks)]**
+ - Matrix improvements **[[@bender2k14](https://github.com/bender2k14)]**
+ - Improvements to image decoding with `SKImage`
 
 ### Maintainence
 
@@ -39,7 +40,7 @@ A set of pre-prepared UI views, panels and surfaces for drawing. One of these vi
 
 ### Changes
 
- - none so far
+ - None
 
 ### Links
 
@@ -63,7 +64,7 @@ A library for text shaping, which is the process of converting Unicode text to g
 
 ### Changes
 
- - Fixed an issue when marshalling strings
+ - Fixed an issue when marshaling strings
 
 ### Links
 
@@ -77,13 +78,15 @@ This package also adds some extension methods to `SKCanvas` to make drawing shap
 
 ### Changes
 
- - none so far
+ - None
 
 ### Links
 
 [NuGet][nuget-skiaharf] **|** [Changelog][change-skiaharf]
 
-## Linux
+## Additional Platforms
+
+### Linux
 
 Because we love everyone in the Linux world just as well as the Microsoft and the Xamarin worlds, we have also included some pre-built Linux native binaries in a new, separate package (see #312):
 
@@ -97,6 +100,19 @@ At the current time, it just contains a Ubuntu 16.04 amd64 build that should wor
 
 If a specific platform is required, you can easily build your own binaries by [following this guide][build-linux].
 
+### Windows Nano Server
+
+We know the .NET Core containers are very cool to use, so we now have support for using the default Windows .NET Core Docker images (see #676):
+
+> `SkiaSharp.NativeAssets.NanoServer`
+
+It is not quite perfect just yet, so the app project needs a little help (see https://github.com/NuGet/Home/issues/8894):
+
+```xml
+<PackageReference Include="SkiaSharp" ExcludeAssets="native" />
+<PackageReference Include="SkiaSharp.NativeAssets.NanoServer" />
+```
+
 ## Samples
 
 There are a large set of samples that show many different features of SkiaSharp. They are broken up into two main groups:
@@ -108,18 +124,18 @@ All the samples that have been built and tested for this version of SkiaSharp ca
 
 [mono-skia]: https://github.com/mono/skia
 [build-linux]: https://github.com/mono/SkiaSharp/wiki/Building-on-Linux
-[code-diff]: https://github.com/mono/SkiaSharp/compare/v1.68.1...VERSION
-[project]: https://github.com/mono/SkiaSharp/projects/ID
-[milestone]: https://github.com/mono/SkiaSharp/milestone/ID
-[nuget-skiasharp]: https://www.nuget.org/packages/SkiaSharp/VERSION
-[nuget-views]: https://www.nuget.org/packages/SkiaSharp.Views/VERSION
-[nuget-forms]: https://www.nuget.org/packages/SkiaSharp.Views.Forms/VERSION
-[nuget-harfbuzz]: https://www.nuget.org/packages/HarfBuzzSharp/VERSION
-[nuget-skiaharf]: https://www.nuget.org/packages/SkiaSharp.HarfBuzz/VERSION
-[ci]: https://dev.azure.com/xamarin/public/_build/results?buildId=VERSION
-[release-ci]: https://dev.azure.com/devdiv/DevDiv/_build/results?buildId=VERSION
-[change-skiasharp]: changelogs/SkiaSharp/VERSION
-[change-views]: changelogs/SkiaSharp.Views/VERSION
-[change-forms]: changelogs/SkiaSharp.Views.Forms/VERSION
-[change-harfbuzz]: changelogs/HarfBuzzSharp/VERSION
-[change-skiaharf]: changelogs/SkiaSharp.HarfBuzz/VERSION
+[code-diff]: https://github.com/mono/SkiaSharp/compare/v1.68.1.1...v1.68.2
+[project]: https://github.com/mono/SkiaSharp/projects/31
+[milestone]: https://github.com/mono/SkiaSharp/milestone/TODO
+[nuget-skiasharp]: https://www.nuget.org/packages/SkiaSharp/1.68.2
+[nuget-views]: https://www.nuget.org/packages/SkiaSharp.Views/1.68.2
+[nuget-forms]: https://www.nuget.org/packages/SkiaSharp.Views.Forms/1.68.2
+[nuget-harfbuzz]: https://www.nuget.org/packages/HarfBuzzSharp/2.6.1.1
+[nuget-skiaharf]: https://www.nuget.org/packages/SkiaSharp.HarfBuzz/1.68.2
+[ci]: https://dev.azure.com/xamarin/public/_build/results?buildId=TODO
+[release-ci]: https://dev.azure.com/devdiv/DevDiv/_build/results?buildId=TODO
+[change-skiasharp]: changelogs/SkiaSharp/1.68.2
+[change-views]: changelogs/SkiaSharp.Views/1.68.2
+[change-forms]: changelogs/SkiaSharp.Views.Forms/1.68.2
+[change-harfbuzz]: changelogs/HarfBuzzSharp/2.6.1.1
+[change-skiaharf]: changelogs/SkiaSharp.HarfBuzz/1.68.2
