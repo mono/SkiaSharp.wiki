@@ -101,7 +101,7 @@ We know the .NET Core containers are very cool to use, so we now have support fo
 
 > `SkiaSharp.NativeAssets.NanoServer`
 
-It is not quite perfect just yet, so the app project needs a little help (see https://github.com/NuGet/Home/issues/8894):
+It is not quite perfect just yet, so the app project needs a little help (see [NuGet/Home#8894](https://github.com/NuGet/Home/issues/8894)):
 
 ```xml
 <PackageReference Include="SkiaSharp" ExcludeAssets="native" />
