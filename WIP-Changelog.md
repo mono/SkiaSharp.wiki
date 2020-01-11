@@ -19,6 +19,7 @@ A cross-platform 2D graphics API for .NET platforms based on Google's Skia Graph
 ### Maintainence
 
  - Updating the projects to use Visual Studio 2019 and .NET Core 3.0
+ - Improving some multi-targeting in projects **[[@bender2k14](https://github.com/bender2k14)]**
 
 ### Links
 
@@ -32,7 +33,7 @@ A set of pre-prepared UI views, panels and surfaces for drawing. One of these vi
 
  - Added some extension methods for converting between SkiaSharp and GTK math types (`SKRect`, `SKPoint` and `SKSize`)
  - Added some extension methods for converting between SkiaSharp image types (`SKImage`, `SKBitmap`, and `SKPixmap`) and GTK `Pixbuf`
- - Fixed some issues with a few GPU-based views
+ - Fixed some issues with a few GPU-based views **[[@validvoid](https://github.com/validvoid)]**
 
 ### Links
 
@@ -45,7 +46,8 @@ A set of pre-prepared views for Xamarin.Forms, for fully cross-platform drawing 
 ### Changes
 
  - A new package (SkiaSharp.Views.Forms.GTK) now adds support for GTK
- - Added support for mouse wheel scrolling
+ - Added support for mouse wheel scrolling **[[@alexandrvslv](https://github.com/alexandrvslv)]**
+ - Fixed a memory leak in the views **[[@zbyszekpy](https://github.com/zbyszekpy)]**
 
 ### Links
 
@@ -57,7 +59,7 @@ A library for text shaping, which is the process of converting Unicode text to g
 
 ### Changes
 
- - TODO
+ - NONE SO FAR
 
 ### Links
 
@@ -71,7 +73,7 @@ This package also adds some extension methods to `SKCanvas` to make drawing shap
 
 ### Changes
 
- - TODO
+ - NONE SO FAR
 
 ### Links
 
