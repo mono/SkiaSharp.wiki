@@ -4,7 +4,7 @@ Preview Feed: https://nugetized.blob.core.windows.net/skiasharp-eap/index.json
 
 Changes: https://github.com/mono/SkiaSharp/compare/v1.68.1.1...master
 
-> Current prerelease: `1.68.2-preview.17`
+> Current prerelease: `1.68.2-preview.21`
 
 ## SkiaSharp
 
@@ -33,7 +33,7 @@ A set of pre-prepared UI views, panels and surfaces for drawing. One of these vi
 
  - Added some extension methods for converting between SkiaSharp and GTK math types (`SKRect`, `SKPoint` and `SKSize`)
  - Added some extension methods for converting between SkiaSharp image types (`SKImage`, `SKBitmap`, and `SKPixmap`) and GTK `Pixbuf`
- - Fixed some issues with a few GPU-based views **[[@validvoid](https://github.com/validvoid)]**
+ - Fixed sampling issues with GPU-based views **[[@validvoid](https://github.com/validvoid)]**
 
 ### Links
 
@@ -47,7 +47,8 @@ A set of pre-prepared views for Xamarin.Forms, for fully cross-platform drawing 
 
  - A new package (SkiaSharp.Views.Forms.GTK) now adds support for GTK
  - Added support for mouse wheel scrolling **[[@alexandrvslv](https://github.com/alexandrvslv)]**
- - Fixed a memory leak in the views **[[@zbyszekpy](https://github.com/zbyszekpy)]**
+ - Fixed a memory leak (and subsequent crash) in the views **[[@zbyszekpy](https://github.com/zbyszekpy)]**
+ - Updated Xamarin.Forms to v4.2+
 
 ### Links
 
