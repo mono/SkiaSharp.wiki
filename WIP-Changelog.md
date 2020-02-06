@@ -12,9 +12,20 @@ A cross-platform 2D graphics API for .NET platforms based on Google's Skia Graph
 
 ### Changes
 
- - Added members to `SKCanvas` for more drawing options: `DrawAtlas`, `DrawPatch` and `DrawArc`
+ - Added `SKColorF` for floating-point colors, and the various overloads for members
+ - Added members to `SKCanvas` for more drawing options: `DrawAtlas`, `DrawPatch`, `DrawArc` and `DrawRoundRectDifference`
  - Added support for the improved Perlin noise shader
+ - Added an overload for `SKImage.ToRasterImage()` to request that the pixel data be actually loaded
+ - Added `ToTextureImage` to `SKImage` to convert a CPU-based raster image to the GPU
  - Added a few extra members and overloads to existing types
+ - Added `IEquatable<T>` to all structs
+ - Implemented equality operators on all structs
+ - Made all getters on structs `readonly`
+ - Added `[EditorBrowsable (EditorBrowsableState.Never)]` to all obsolete members to improve IntelliSense
+ - Added `ToShader()` to `SKBitmap`, `SKImage` and `SKPicture` to convert each to a `SKShader`
+ - Added useful versions of the `SKMatrix` members: `Concat`, `PreConcat`, `PostConcat`
+ - Added a whole bunch of members to `SKRegion` for the "quick" reject/contains
+ - Added the various iterators to `SKRegion`
 
 ### Maintainence
 
