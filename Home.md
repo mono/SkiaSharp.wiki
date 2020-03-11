@@ -10,6 +10,8 @@
 
 ## Building SkiaSharp
 
+* [Building on Windows & macOS](Building-SkiaSharp)  
+  All the bits needed to build a custom version of SkiaSharp.
 * [Building on Linux](Building-on-Linux)  
   All the bits needed to build a custom version of `libSkiaSharp.so` for any specific distro/version of Linux.
 * [Creating Bindings](Creating-Bindings)  
