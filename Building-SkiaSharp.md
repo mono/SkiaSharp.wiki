@@ -99,6 +99,8 @@ In addition to a few extra dependencies, the [Managed-Only build dependencies](#
     - Using IDE: Install the `4.0 Mobile` | `Native app. development (IDE)`
     - Make sure the root is in the `TIZEN_STUDIO_HOME` environment variable, or at `~/tizen-studio`.
     - Tizen Studio requires Java 8/9/10 to be installed and available in the `PATH` environment variable.
+ - [Clang 9+](.\scripts\install-llvm.ps1)
+ - nano-api-scan .NET Core Tool - `dotnet tool install -g nano-api-scan`
 
 
 ## Generating Documentation
