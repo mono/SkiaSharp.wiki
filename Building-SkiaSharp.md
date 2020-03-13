@@ -41,6 +41,7 @@ In many cases, you just want to fix a bug in the managed code. If this is the ca
     - Individual components
        - .NET Framework 4.7 SDK
        - .NET Framework 4.7 targeting pack
+ - [GTK# 2.12](https://xamarin.azureedge.net/GTKforWindows/Windows/gtk-sharp-2.12.45.msi)
 
 ### Preparation
 
@@ -85,7 +86,7 @@ In addition to a few extra dependencies, the [Managed-Only build dependencies](#
  - [Visual Studio 2017+](https://visualstudio.microsoft.com/vs/)
     - Desktop development with C++
        - Windows 10 SDK (10.0.16299)
-       - Windows 10 SDK (10.0.10240)
+       - [Windows 10 SDK (10.0.10240)](https://go.microsoft.com/fwlink/p/?LinkId=619296)
        - Windows 8.1 SDK and UCRT SDK
        - VC++ 2015.3 v14.00 (v140) toolset for desktop
     - Individual components
