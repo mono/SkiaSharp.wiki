@@ -106,6 +106,12 @@ In addition to a few extra dependencies, the [Managed-Only build dependencies](#
  - nano-api-scan .NET Core Tool
     - Run `dotnet tool install -g nano-api-scan`
 
+**Linux Dependencies**
+ - Python 2
+ - Clang 9+
+ - Mono (completed)
+ - MSBuild
+ - Tizen Studio 2.4+
 
 ## Generating Documentation
 
