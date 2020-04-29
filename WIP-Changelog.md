@@ -16,21 +16,31 @@ A cross-platform 2D graphics API for .NET platforms based on Google's Skia Graph
  - Added members to `SKCanvas` for more drawing options: `DrawAtlas`, `DrawPatch`, `DrawArc` and `DrawRoundRectDifference`
  - Added support for the improved Perlin noise shader
  - Added an overload for `SKImage.ToRasterImage()` to request that the pixel data be actually loaded
- - Added `ToTextureImage` to `SKImage` to convert a CPU-based raster image to the GPU
- - Added a few extra members and overloads to existing types
- - Added `IEquatable<T>` to all structs
- - Implemented equality operators on all structs
- - Made all getters on structs `readonly`
- - Added `[EditorBrowsable (EditorBrowsableState.Never)]` to all obsolete members to improve IntelliSense
+ - Added `ToTextureImage` to `SKImage` to copy a CPU-based raster image to the GPU
  - Added `ToShader()` to `SKBitmap`, `SKImage` and `SKPicture` to convert each to a `SKShader`
  - Added useful versions of the `SKMatrix` members: `Concat`, `PreConcat`, `PostConcat`
  - Added a whole bunch of members to `SKRegion` for the "quick" reject/contains
  - Added the various iterators to `SKRegion`
+ - Fixed the issue where passing `null` for image filters threw an exception **[[@Ziriax](https://github.com/Ziriax)]**
+ - Fixed the issue where passing `null` to `SKPathMeasure` threw an exception **[[@Ziriax](https://github.com/Ziriax)]**
+ - Removed all use of reflection for a big performance boost **[[@Gillibald](https://github.com/Gillibald)]**
+ - Added `IEquatable<T>` to all structs
+ - Made all getters on structs `readonly`
+ - Implemented equality operators on all structs
+ - Added a few extra members and overloads to existing types
+ - Added `[EditorBrowsable (EditorBrowsableState.Never)]` to all obsolete members to improve IntelliSense
+ - Made use of array pools where possible
+ - Multiple memory management improvements
+ - Fixed several bugs relating to object lifetime and disposal
 
 ### Maintainence
 
  - Updating the projects to use Visual Studio 2019 and .NET Core 3.0
  - Improving some multi-targeting in projects **[[@bender2k14](https://github.com/bender2k14)]**
+ - Updated the minimum supported Android to v4.1 (API level 16)
+ - Updated the Android NDK to r19c
+ - Updated the MSVC compiler to v14.2
+ - Updated Clang compiler to v9.0
 
 ### Links
 
@@ -45,6 +55,7 @@ A set of pre-prepared UI views, panels and surfaces for drawing. One of these vi
  - Added some extension methods for converting between SkiaSharp and GTK math types (`SKRect`, `SKPoint` and `SKSize`)
  - Added some extension methods for converting between SkiaSharp image types (`SKImage`, `SKBitmap`, and `SKPixmap`) and GTK `Pixbuf`
  - Fixed sampling issues with GPU-based views **[[@validvoid](https://github.com/validvoid)]**
+ - Updated to the latest commit of ANGLE
 
 ### Links
 
@@ -58,8 +69,9 @@ A set of pre-prepared views for Xamarin.Forms, for fully cross-platform drawing 
 
  - A new package (SkiaSharp.Views.Forms.GTK) now adds support for GTK
  - Added support for mouse wheel scrolling **[[@alexandrvslv](https://github.com/alexandrvslv)]**
+ - Added support for `SKTouchDeviceType` and touch pressure for touch events on Android **[[@mscherotter](https://github.com/mscherotter)]**
  - Fixed a memory leak (and subsequent crash) in the views **[[@zbyszekpy](https://github.com/zbyszekpy)]**
- - Updated Xamarin.Forms to v4.2+
+ - Updated Xamarin.Forms to v4.4+
 
 ### Links
 
@@ -137,12 +149,12 @@ All the samples that have been built and tested for this version of SkiaSharp ca
 [nuget-skiasharp]: https://www.nuget.org/packages/SkiaSharp/1.68.2
 [nuget-views]: https://www.nuget.org/packages/SkiaSharp.Views/1.68.2
 [nuget-forms]: https://www.nuget.org/packages/SkiaSharp.Views.Forms/1.68.2
-[nuget-harfbuzz]: https://www.nuget.org/packages/HarfBuzzSharp/2.6.1.1
+[nuget-harfbuzz]: https://www.nuget.org/packages/HarfBuzzSharp/2.6.1.2
 [nuget-skiaharf]: https://www.nuget.org/packages/SkiaSharp.HarfBuzz/1.68.2
 [ci]: https://dev.azure.com/xamarin/public/_build/results?buildId=TODO
 [release-ci]: https://dev.azure.com/devdiv/DevDiv/_build/results?buildId=TODO
 [change-skiasharp]: changelogs/SkiaSharp/1.68.2
 [change-views]: changelogs/SkiaSharp.Views/1.68.2
 [change-forms]: changelogs/SkiaSharp.Views.Forms/1.68.2
-[change-harfbuzz]: changelogs/HarfBuzzSharp/2.6.1.1
+[change-harfbuzz]: changelogs/HarfBuzzSharp/2.6.1.2
 [change-skiaharf]: changelogs/SkiaSharp.HarfBuzz/1.68.2
