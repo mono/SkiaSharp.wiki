@@ -42,6 +42,12 @@ A cross-platform 2D graphics API for .NET platforms based on Google's Skia Graph
  - Updated the MSVC compiler to v14.2
  - Updated Clang compiler to v9.0
 
+### Known Issues
+
+ - Not quite an issue, but still something to be aware of: https://github.com/microsoft/microsoft-ui-xaml/issues/1446
+   > API __CxxFrameHandler4 in vcruntime140_1_app.dll is not supported for this application type. libGLESv2.dll calls this API.  
+   > API __CxxFrameHandler4 in vcruntime140_1_app.dll is not supported for this application type. libSkiaSharp.dll calls this API.
+
 ### Links
 
 [NuGet][nuget-skiasharp] **|** [Code Diff][code-diff] **|** [Project][project] **|** [Milestone][milestone] **|** [Changelog][change-skiasharp] **|** [CI][ci] **|** [Release CI][release-ci]
