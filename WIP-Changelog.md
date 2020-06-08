@@ -2,9 +2,9 @@
 
 Preview Feed: https://nugetized.blob.core.windows.net/skiasharp-eap/index.json
 
-Changes: https://github.com/mono/SkiaSharp/compare/v1.68.1.1...master
+Changes: https://github.com/mono/SkiaSharp/compare/v1.68.3...master
 
-> Current prerelease: `1.68.2-preview.73`
+> Current prerelease: `2.80.0-preview.3`
 
 ## SkiaSharp
 
@@ -12,6 +12,9 @@ A cross-platform 2D graphics API for .NET platforms based on Google's Skia Graph
 
 ### Changes
 
+ - TODO
+
+<!--
  - Added `SKColorF` for floating-point colors, and the various overloads for members
  - Added members to `SKCanvas` for more drawing options: `DrawAtlas`, `DrawPatch`, `DrawArc` and `DrawRoundRectDifference`
  - Added support for the improved Perlin noise shader
@@ -32,15 +35,11 @@ A cross-platform 2D graphics API for .NET platforms based on Google's Skia Graph
  - Made use of array pools where possible
  - Multiple memory management improvements
  - Fixed several bugs relating to object lifetime and disposal
+-->
 
 ### Maintainence
 
- - Updating the projects to use Visual Studio 2019 and .NET Core 3.0
- - Improving some multi-targeting in projects **[[@bender2k14](https://github.com/bender2k14)]**
- - Updated the minimum supported Android to v4.1 (API level 16)
- - Updated the Android NDK to r19c
- - Updated the MSVC compiler to v14.2
- - Updated Clang compiler to v9.0
+ - TODO
 
 ### Known Issues
 
@@ -58,10 +57,7 @@ A set of pre-prepared UI views, panels and surfaces for drawing. One of these vi
 
 ### Changes
 
- - Added some extension methods for converting between SkiaSharp and GTK math types (`SKRect`, `SKPoint` and `SKSize`)
- - Added some extension methods for converting between SkiaSharp image types (`SKImage`, `SKBitmap`, and `SKPixmap`) and GTK `Pixbuf`
- - Fixed sampling issues with GPU-based views **[[@validvoid](https://github.com/validvoid)]**
- - Updated to the latest commit of ANGLE
+ - TODO
 
 ### Links
 
@@ -73,11 +69,7 @@ A set of pre-prepared views for Xamarin.Forms, for fully cross-platform drawing 
 
 ### Changes
 
- - A new package (SkiaSharp.Views.Forms.GTK) now adds support for GTK
- - Added support for mouse wheel scrolling **[[@alexandrvslv](https://github.com/alexandrvslv)]**
- - Added support for `SKTouchDeviceType` and touch pressure for touch events on Android **[[@mscherotter](https://github.com/mscherotter)]**
- - Fixed a memory leak (and subsequent crash) in the views **[[@zbyszekpy](https://github.com/zbyszekpy)]**
- - Updated Xamarin.Forms to v4.4+
+ - TODO
 
 ### Links
 
@@ -89,7 +81,7 @@ A library for text shaping, which is the process of converting Unicode text to g
 
 ### Changes
 
- - NONE SO FAR
+ - TODO
 
 ### Links
 
@@ -103,7 +95,7 @@ This package also adds some extension methods to `SKCanvas` to make drawing shap
 
 ### Changes
 
- - NONE SO FAR
+ - TODO
 
 ### Links
 
@@ -149,18 +141,18 @@ All the samples that have been built and tested for this version of SkiaSharp ca
 
 [mono-skia]: https://github.com/mono/skia
 [build-linux]: https://github.com/mono/SkiaSharp/wiki/Building-on-Linux
-[code-diff]: https://github.com/mono/SkiaSharp/compare/v1.68.1.1...v1.68.2
-[project]: https://github.com/mono/SkiaSharp/projects/31
-[milestone]: https://github.com/mono/SkiaSharp/milestone/33
-[nuget-skiasharp]: https://www.nuget.org/packages/SkiaSharp/1.68.2
-[nuget-views]: https://www.nuget.org/packages/SkiaSharp.Views/1.68.2
-[nuget-forms]: https://www.nuget.org/packages/SkiaSharp.Views.Forms/1.68.2
-[nuget-harfbuzz]: https://www.nuget.org/packages/HarfBuzzSharp/2.6.1.2
-[nuget-skiaharf]: https://www.nuget.org/packages/SkiaSharp.HarfBuzz/1.68.2
-[ci]: https://dev.azure.com/xamarin/public/_build/results?buildId=TODO
-[release-ci]: https://dev.azure.com/devdiv/DevDiv/_build/results?buildId=TODO
-[change-skiasharp]: changelogs/SkiaSharp/1.68.2
-[change-views]: changelogs/SkiaSharp.Views/1.68.2
-[change-forms]: changelogs/SkiaSharp.Views.Forms/1.68.2
-[change-harfbuzz]: changelogs/HarfBuzzSharp/2.6.1.2
-[change-skiaharf]: changelogs/SkiaSharp.HarfBuzz/1.68.2
+[code-diff]: https://github.com/mono/SkiaSharp/compare/v1.68.3...v2.80.0-preview.3
+[project]: https://github.com/mono/SkiaSharp/projects/28
+[milestone]: https://github.com/mono/SkiaSharp/milestone/36
+[nuget-skiasharp]: https://www.nuget.org/packages/SkiaSharp/2.80.0-preview.3
+[nuget-views]: https://www.nuget.org/packages/SkiaSharp.Views/2.80.0-preview.3
+[nuget-forms]: https://www.nuget.org/packages/SkiaSharp.Views.Forms/2.80.0-preview.3
+[nuget-harfbuzz]: https://www.nuget.org/packages/HarfBuzzSharp/2.6.1.5-preview.3
+[nuget-skiaharf]: https://www.nuget.org/packages/SkiaSharp.HarfBuzz/2.80.0-preview.3
+[ci]: https://dev.azure.com/xamarin/public/_build/results?buildId=19988
+[release-ci]: https://dev.azure.com/devdiv/DevDiv/_build/results?buildId=3788809
+[change-skiasharp]: changelogs/SkiaSharp/2.80.0
+[change-views]: changelogs/SkiaSharp.Views/2.80.0
+[change-forms]: changelogs/SkiaSharp.Views.Forms/2.80.0
+[change-harfbuzz]: changelogs/HarfBuzzSharp/2.6.1.5
+[change-skiaharf]: changelogs/SkiaSharp.HarfBuzz/2.80.0
