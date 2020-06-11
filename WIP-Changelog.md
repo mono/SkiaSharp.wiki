@@ -4,45 +4,53 @@ Preview Feed: https://nugetized.blob.core.windows.net/skiasharp-eap/index.json
 
 Changes: https://github.com/mono/SkiaSharp/compare/v1.68.3...master
 
-> Current prerelease: `2.80.0-preview.3`
+> Current prerelease: `2.80.0-preview.11`
 
 ## SkiaSharp
 
 A cross-platform 2D graphics API for .NET platforms based on Google's Skia Graphics Library. It provides a comprehensive 2D API that can be used across mobile, server and desktop models to render images.
 
+### Major Changes
+
+ - Brand new skia version: milestone 80
+    - All changelogs [here][change-skia]
+ - Support for Vulkan backends **[[@tuccio](https://github.com/tuccio)]** **[[@MarchingCube](https://github.com/MarchingCube)]**
+    - Supported on Android, Windows and Linux
+    - New `GRVkBackendContext`, `GRVkImageInfo` and more types
+ - `SKColorSpace` and related types have been reworked
+    - New type for accessing transfer functions and ICC profiles
+    - Removing usage of `SKMatrix44` since it is going to be obsolete soon
+ - Text processing has been entirely re-written to use the new `SKFont` type
+    - Text-related subset of `SKPaint`
+    - APIs based on `Span<T>` for almost zero-allocation processing
+    - `SKTextBlob` and `SKTextBlobBuilder` now focus on glyphs and only expose convenience members for text
+ - UWP now has ARM 64 support
+
 ### Changes
 
- - TODO
-
-<!--
- - Added `SKColorF` for floating-point colors, and the various overloads for members
- - Added members to `SKCanvas` for more drawing options: `DrawAtlas`, `DrawPatch`, `DrawArc` and `DrawRoundRectDifference`
- - Added support for the improved Perlin noise shader
- - Added an overload for `SKImage.ToRasterImage()` to request that the pixel data be actually loaded
- - Added `ToTextureImage` to `SKImage` to copy a CPU-based raster image to the GPU
- - Added `ToShader()` to `SKBitmap`, `SKImage` and `SKPicture` to convert each to a `SKShader`
- - Added useful versions of the `SKMatrix` members: `Concat`, `PreConcat`, `PostConcat`
- - Added a whole bunch of members to `SKRegion` for the "quick" reject/contains
- - Added the various iterators to `SKRegion`
- - Fixed the issue where passing `null` for image filters threw an exception **[[@Ziriax](https://github.com/Ziriax)]**
- - Fixed the issue where passing `null` to `SKPathMeasure` threw an exception **[[@Ziriax](https://github.com/Ziriax)]**
- - Removed all use of reflection for a big performance boost **[[@Gillibald](https://github.com/Gillibald)]**
- - Added `IEquatable<T>` to all structs
- - Made all getters on structs `readonly`
- - Implemented equality operators on all structs
- - Added a few extra members and overloads to existing types
- - Added `[EditorBrowsable (EditorBrowsableState.Never)]` to all obsolete members to improve IntelliSense
- - Made use of array pools where possible
- - Multiple memory management improvements
- - Fixed several bugs relating to object lifetime and disposal
--->
+ - Unifying some APIs
+    - Moving from `SKEncoding` to `SKTextEncoding`
+    - Moving away from `GRPixelConfig` to `SKColorType`
+ - Improved the way GPU types are created and used
+    - `GRContext` and `GRGlInterface` have been streamlined
+ - Several color space related types have been deprecated in favor of improved types
+ - `SKCanvas.DrawTextOnPath` now has support for not warping characters **[[@Ziriax](https://github.com/Ziriax)]**
+    - Native support was dropped in skia, but we now also have a better implementation
 
 ### Maintainence
 
- - TODO
+ - Brand new images! Sharper than skia, if I say so myself...
+ - Minimum version of Windows for UWP is now 10.0.16299+
+ - Native artifacts for libSkiaSharp are no longer embedded into the managed .dlls
+    - Build performance improvement
+    - Easier to control
+ - Samples updated to more modern libraries and code
 
 ### Known Issues
 
+ - **Tizen is not yet supported (#1273)**
+    - The existing Tizen SDK does not have a new enough version of clang.
+    - If all goes according to plan, we will get support when we go stable
  - Not quite an issue, but still something to be aware of: https://github.com/microsoft/microsoft-ui-xaml/issues/1446
    > API __CxxFrameHandler4 in vcruntime140_1_app.dll is not supported for this application type. libGLESv2.dll calls this API.  
    > API __CxxFrameHandler4 in vcruntime140_1_app.dll is not supported for this application type. libSkiaSharp.dll calls this API.
@@ -57,7 +65,7 @@ A set of pre-prepared UI views, panels and surfaces for drawing. One of these vi
 
 ### Changes
 
- - TODO
+ - None yet
 
 ### Links
 
@@ -69,7 +77,7 @@ A set of pre-prepared views for Xamarin.Forms, for fully cross-platform drawing 
 
 ### Changes
 
- - TODO
+ - Minimum version of Xamarin.Forms is now 4.5+
 
 ### Links
 
@@ -81,7 +89,7 @@ A library for text shaping, which is the process of converting Unicode text to g
 
 ### Changes
 
- - TODO
+ - None yet
 
 ### Links
 
@@ -95,11 +103,24 @@ This package also adds some extension methods to `SKCanvas` to make drawing shap
 
 ### Changes
 
- - TODO
+ - New overloads for `SKCanvas.DrawShapedText` to make simple cases easier
 
 ### Links
 
 [NuGet][nuget-skiaharf] **|** [Changelog][change-skiaharf]
+
+## SkiaSharp.Vulkan.SharpVk _(preview)_
+
+Because working with pointers is not nice, especially when you have an already perfectly good Vulkan API from [SharpVk][sharpvk], we have a package that provides a way to use that library with our library.
+
+### Changes
+
+ - Added `GRSharpVkBackendContext` to directly use SharpVk objects to construct the `GRVkBackendContext`
+ - Added extensions methods for `GRVkExtensions` to make initialization easier when using SharpVk objects
+
+### Links
+
+[NuGet][nuget-skiasvk] **|** [Changelog][change-skiasvk]
 
 ## Additional Platforms
 
@@ -149,6 +170,7 @@ All the samples that have been built and tested for this version of SkiaSharp ca
 [nuget-forms]: https://www.nuget.org/packages/SkiaSharp.Views.Forms/2.80.0-preview.3
 [nuget-harfbuzz]: https://www.nuget.org/packages/HarfBuzzSharp/2.6.1.5-preview.3
 [nuget-skiaharf]: https://www.nuget.org/packages/SkiaSharp.HarfBuzz/2.80.0-preview.3
+[nuget-skiasvk]: https://www.nuget.org/packages/SkiaSharp.Vulkan.SharpVk/2.80.0-preview.3
 [ci]: https://dev.azure.com/xamarin/public/_build/results?buildId=19988
 [release-ci]: https://dev.azure.com/devdiv/DevDiv/_build/results?buildId=3788809
 [change-skiasharp]: changelogs/SkiaSharp/2.80.0
@@ -156,3 +178,6 @@ All the samples that have been built and tested for this version of SkiaSharp ca
 [change-forms]: changelogs/SkiaSharp.Views.Forms/2.80.0
 [change-harfbuzz]: changelogs/HarfBuzzSharp/2.6.1.5
 [change-skiaharf]: changelogs/SkiaSharp.HarfBuzz/2.80.0
+[change-skiasvk]: changelogs/SkiaSharp.Vulkan.SharpVk/2.80.0
+[change-skia]: https://github.com/mono/SkiaSharp/wiki/Native-Changelogs
+[sharpvk]: https://github.com/FacticiusVir/SharpVk
