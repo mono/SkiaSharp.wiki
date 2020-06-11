@@ -12,8 +12,8 @@ A cross-platform 2D graphics API for .NET platforms based on Google's Skia Graph
 
 ### Major Changes
 
- - Brand new skia version: milestone 80
-    - All changelogs [here][change-skia]
+ - **Brand new skia version: milestone 80**
+    - All native changelogs [here][change-skia]
  - Support for Vulkan backends **[[@tuccio](https://github.com/tuccio)]** **[[@MarchingCube](https://github.com/MarchingCube)]**
     - Supported on Android, Windows and Linux
     - New `GRVkBackendContext`, `GRVkImageInfo` and more types
