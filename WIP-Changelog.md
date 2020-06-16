@@ -4,7 +4,7 @@ Preview Feed: https://nugetized.blob.core.windows.net/skiasharp-eap/index.json
 
 Changes: https://github.com/mono/SkiaSharp/compare/v1.68.3...master
 
-> Current prerelease: `2.80.0-preview.11`
+> Current prerelease: `2.80.0-preview.12`
 
 ## SkiaSharp
 
