@@ -25,6 +25,9 @@ A cross-platform 2D graphics API for .NET platforms based on Google's Skia Graph
     - APIs based on `Span<T>` for almost zero-allocation processing
     - `SKTextBlob` and `SKTextBlobBuilder` now focus on glyphs and only expose convenience members for text
  - UWP now has ARM 64 support
+ - libSkiaSharp for all platforms are no longer embedded in the dlls  
+    - Improves build performance
+    - Allows for better control when excluding native assets
 
 ### Changes
 
