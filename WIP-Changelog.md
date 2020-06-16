@@ -36,6 +36,8 @@ A cross-platform 2D graphics API for .NET platforms based on Google's Skia Graph
  - Several color space related types have been deprecated in favor of improved types
  - `SKCanvas.DrawTextOnPath` now has support for not warping characters **[[@Ziriax](https://github.com/Ziriax)]**
     - Native support was dropped in skia, but we now also have a better implementation
+ - `SKPaint` now supports getting and setting `SKColorF` (with or without a color space)
+ - `SKPath.ToWinding()` can be used to convert the current path to a path that has a winding fill type
 
 ### Maintainence
 
