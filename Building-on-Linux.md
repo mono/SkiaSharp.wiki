@@ -33,6 +33,8 @@ Next, create the build (ninja) files using various arguments:
         extra_cflags=[ "-DSKIA_C_DLL" ]
         linux_soname_version="60.1.0"'
 
+> The latest arguments used per build can be found in the [`native/linux/build.cake` file](https://github.com/mono/SkiaSharp/blob/master/native/linux/build.cake)
+
 Finally, build the native `libSkiaSharp.so` binary:
 
     ../depot_tools/ninja 'SkiaSharp' -C 'out/linux/x64'
