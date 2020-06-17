@@ -14,6 +14,8 @@ In order to build `libSkiaSharp`, Google's [**depot_tools**](https://chromium.go
 
     git clone https://chromium.googlesource.com/chromium/tools/depot_tools.git
 
+> In order to build on some platforms, it is necessary it skip **depot_tools** and rather use the native `gn` and `ninja` packages.
+
 ## Building
 
 Once **skia** and **depot_tools** are cloned, building happens in 3 steps (before anything happens, make sure you are working in the directory that you cloned **skia** into - eg `cd skia`):
