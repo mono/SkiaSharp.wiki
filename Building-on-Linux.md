@@ -45,6 +45,8 @@ To build other types of linux-y binaries, you can tweak the `--args` value. Some
 
  - disable GPU:  
    `--args='... skia_enable_gpu=false ...'`
+ - static library (.a):  
+   `--args='... is_static_skiasharp=true ...'`
  - customize the compilers:  
    `--args='... cc="gcc" cxx="g++" ar="ar" ...'`
  - adding C/C++ flags:
