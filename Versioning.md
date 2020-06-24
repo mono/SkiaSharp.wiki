@@ -8,7 +8,7 @@ The version number for SkiaSharp is as follows: `major.skia.minor.patch`
 
  - `major` represents a major upgrade that radically changes the underlying API and/or _behavior_  
    This usually happens after a long period of using the same skia version and several iterations have finally made APIs obsolete. Or, it may be the case that there are fairly large behavior changes that might warrant some closer testing.
-   An example would be when v2 changed the way color spaces were loaded and handled s well as the way text was processed.
+   An example would be when v2 changed the way color spaces were loaded and handled as well as the way text was processed.
  - `skia` represents the milestone/tag provided by Google  
    In many cases, this is not really a major change in the same way `major` because even though the engine has received many updates, the overall behavior is very similar.
  - `minor` represents an update with either bug fixes or new APIs  
