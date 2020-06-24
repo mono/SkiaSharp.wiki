@@ -25,19 +25,19 @@
     <td align="right"><b>GTK# 2</b></td>
     <!-- CPU -->
     <td align="center">✔️<br/><code>SKWidget</code></td>
-    <td align="center">🕵️<br/><em>(under investigation)</em></td>
+    <td align="center">✔️<br/><code>SKCanvasView</code></td>
     <!-- GPU -->
     <td align="center">🕵️<br/><em>(under investigation)</em></td>
-    <td align="center">🕵️<br/><em>(under investigation)</em></td>
+    <td align="center">✔️<br/><code>SKGLView</code></td>
   </tr>
   <tr>
     <td align="right"><b>GTK# 3</b></td>
     <!-- CPU -->
     <td align="center">✔️<br/><code>SKDrawingArea</code></td>
-    <td align="center">🕵️<br/><em>(under investigation)</em></td>
+    <td align="center">❌<br/><em>(Xamarin.Forms)</em></td>
     <!-- GPU -->
     <td align="center">🕵️<br/><em>(under investigation)</em></td>
-    <td align="center">🕵️<br/><em>(under investigation)</em></td>
+    <td align="center">❌<br/><em>(Xamarin.Forms)</em></td>
   </tr>
   <tr>
     <td align="right"><b>iOS</b></td>
