@@ -14,18 +14,21 @@ A cross-platform 2D graphics API for .NET platforms based on Google's Skia Graph
 
  - **Brand new skia version: milestone 80**
     - All native changelogs [here][change-skia]
+ - **ARM64 support for Windows**
+    - This includes both UWP and Win32 platforms
+ - **Alpine / musl support for Linux**
+    - This includes both the standard and no-dependency builds
  - Support for Vulkan backends **[[@tuccio](https://github.com/tuccio)]** **[[@MarchingCube](https://github.com/MarchingCube)]**
     - Supported on Android, Windows and Linux
     - New `GRVkBackendContext`, `GRVkImageInfo` and more types
  - `SKColorSpace` and related types have been reworked
     - New type for accessing transfer functions and ICC profiles
     - Removing usage of `SKMatrix44` since it is going to be obsolete soon
- - Text processing has been entirely re-written to use the new `SKFont` type
-    - Text-related subset of `SKPaint`
+ - Text processing has been entirely re-written to use the new `SKFont` type under the hood
+    - `SKFont` is a text-related subset of `SKPaint`
     - APIs based on `Span<T>` for almost zero-allocation processing
     - `SKTextBlob` and `SKTextBlobBuilder` now focus on glyphs and only expose convenience members for text
- - Windows now has ARM64 support for both UWP and Win32
- - libSkiaSharp for all platforms are no longer embedded in the dlls  
+ - Native libSkiaSharp for all platforms are no longer embedded in the dlls  
     - Improves build performance
     - Allows for better control when excluding native assets
 
@@ -60,6 +63,9 @@ A cross-platform 2D graphics API for .NET platforms based on Google's Skia Graph
 
  - **Tizen is not yet supported (#1273)**
     - The existing Tizen SDK does not have a new enough version of clang. We are working on this.
+ - The "runtimes" folder for SkiaSharp and HarfBuzzSharp do contain all the platforms
+   - This is not so great when iOS appears for an ASP.NET Core app
+   - This will be fixed in https://github.com/mono/SkiaSharp/issues/1301
  - Not quite an issue, but still something to be aware of: https://github.com/microsoft/microsoft-ui-xaml/issues/1446
    > API __CxxFrameHandler4 in vcruntime140_1_app.dll is not supported for this application type. libGLESv2.dll calls this API.  
    > API __CxxFrameHandler4 in vcruntime140_1_app.dll is not supported for this application type. libSkiaSharp.dll calls this API.
