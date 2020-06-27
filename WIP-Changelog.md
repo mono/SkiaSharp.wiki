@@ -4,7 +4,7 @@ Preview Feed: https://nugetized.blob.core.windows.net/skiasharp-eap/index.json
 
 Changes: https://github.com/mono/SkiaSharp/compare/v1.68.3...master
 
-> Current prerelease: `2.80.0-preview.14`
+> Current prerelease: `2.80.0-preview.24`
 
 ## SkiaSharp
 
@@ -171,15 +171,15 @@ All the samples that have been built and tested for this version of SkiaSharp ca
 
 [mono-skia]: https://github.com/mono/skia
 [build-linux]: https://github.com/mono/SkiaSharp/wiki/Building-on-Linux
-[code-diff]: https://github.com/mono/SkiaSharp/compare/v1.68.3...v2.80.0-preview.14
+[code-diff]: https://github.com/mono/SkiaSharp/compare/v1.68.3...v2.80.0-preview.24
 [project]: https://github.com/mono/SkiaSharp/projects/28
 [milestone]: https://github.com/mono/SkiaSharp/milestone/36
-[nuget-skiasharp]: https://www.nuget.org/packages/SkiaSharp/2.80.0-preview.14
-[nuget-views]: https://www.nuget.org/packages/SkiaSharp.Views/2.80.0-preview.14
-[nuget-forms]: https://www.nuget.org/packages/SkiaSharp.Views.Forms/2.80.0-preview.14
-[nuget-harfbuzz]: https://www.nuget.org/packages/HarfBuzzSharp/2.6.1.5-preview.14
-[nuget-skiaharf]: https://www.nuget.org/packages/SkiaSharp.HarfBuzz/2.80.0-preview.14
-[nuget-skiasvk]: https://www.nuget.org/packages/SkiaSharp.Vulkan.SharpVk/2.80.0-preview.14
+[nuget-skiasharp]: https://www.nuget.org/packages/SkiaSharp/2.80.0-preview.24
+[nuget-views]: https://www.nuget.org/packages/SkiaSharp.Views/2.80.0-preview.24
+[nuget-forms]: https://www.nuget.org/packages/SkiaSharp.Views.Forms/2.80.0-preview.24
+[nuget-harfbuzz]: https://www.nuget.org/packages/HarfBuzzSharp/2.6.1.5-preview.24
+[nuget-skiaharf]: https://www.nuget.org/packages/SkiaSharp.HarfBuzz/2.80.0-preview.24
+[nuget-skiasvk]: https://www.nuget.org/packages/SkiaSharp.Vulkan.SharpVk/2.80.0-preview.24
 [ci]: https://dev.azure.com/xamarin/public/_build/results?buildId=19988
 [release-ci]: https://dev.azure.com/devdiv/DevDiv/_build/results?buildId=3788809
 [change-skiasharp]: changelogs/SkiaSharp/2.80.0
