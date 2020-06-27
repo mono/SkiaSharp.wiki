@@ -75,7 +75,7 @@ Once everything is installed and the source is cloned, run `docker build` on you
 
 ```sh
 (cd <path-to-dockerfile-dir> && docker build --tag <custom-tag> .)
-docker run --rm --name <custom-name> --volume $(pwd):/work <custom-tag> 
+docker run --rm --name <custom-name> --volume $(pwd):/work <custom-tag> \
     /bin/bash ./bootstrapper.sh -t externals-linux --variant=<friendly-name> <additional-args>
 ```
 
@@ -89,7 +89,7 @@ For example:
 
 ```sh
 (cd scripts/Docker/alpine/amd64 && docker build --tag skiasharp-alpine .)
-docker run --rm --name skiasharp-alpine --volume $(pwd):/work skiasharp-alpine 
+docker run --rm --name skiasharp-alpine --volume $(pwd):/work skiasharp-alpine \
     /bin/bash ./bootstrapper.sh -t externals-linux --variant=alpine --buildarch=x64 --gn=gn --ninja=ninja
 ```
 
