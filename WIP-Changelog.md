@@ -4,7 +4,7 @@ Preview Feed: https://nugetized.blob.core.windows.net/skiasharp-eap/index.json
 
 Changes: https://github.com/mono/SkiaSharp/compare/v1.68.3...master
 
-> Current prerelease: `2.80.0-preview.12`
+> Current prerelease: `2.80.0-preview.14`
 
 ## SkiaSharp
 
@@ -24,7 +24,7 @@ A cross-platform 2D graphics API for .NET platforms based on Google's Skia Graph
     - Text-related subset of `SKPaint`
     - APIs based on `Span<T>` for almost zero-allocation processing
     - `SKTextBlob` and `SKTextBlobBuilder` now focus on glyphs and only expose convenience members for text
- - UWP now has ARM 64 support
+ - Windows now has ARM64 support for both UWP and Win32
  - libSkiaSharp for all platforms are no longer embedded in the dlls  
     - Improves build performance
     - Allows for better control when excluding native assets
@@ -41,21 +41,25 @@ A cross-platform 2D graphics API for .NET platforms based on Google's Skia Graph
     - Native support was dropped in skia, but we now also have a better implementation
  - `SKPaint` now supports getting and setting `SKColorF` (with or without a color space)
  - `SKPath.ToWinding()` can be used to convert the current path to a path that has a winding fill type
+ - .NET Framework apps now properly load the 32/64 bit libraries, as well as support ARM
+ - Several `SKImageFilter` factory methods now have additional overloads
+ - Managed library now knows what version of the native library it supports, and will throw if an invalid library is used (#1252)
 
 ### Maintainence
 
  - Brand new images! Sharper than skia, if I say so myself...
- - Minimum version of Windows for UWP is now 10.0.16299+
+ - Minimum version of Windows for UWP is now 10.0.16299
+ - Minimum version of .NET Framework for is now 4.6.2
  - Native artifacts for libSkiaSharp are no longer embedded into the managed .dlls
     - Build performance improvement
     - Easier to control
  - Samples updated to more modern libraries and code
+ - Added code coverage to the build system
 
 ### Known Issues
 
  - **Tizen is not yet supported (#1273)**
-    - The existing Tizen SDK does not have a new enough version of clang.
-    - If all goes according to plan, we will get support when we go stable
+    - The existing Tizen SDK does not have a new enough version of clang. We are working on this.
  - Not quite an issue, but still something to be aware of: https://github.com/microsoft/microsoft-ui-xaml/issues/1446
    > API __CxxFrameHandler4 in vcruntime140_1_app.dll is not supported for this application type. libGLESv2.dll calls this API.  
    > API __CxxFrameHandler4 in vcruntime140_1_app.dll is not supported for this application type. libSkiaSharp.dll calls this API.
@@ -167,15 +171,15 @@ All the samples that have been built and tested for this version of SkiaSharp ca
 
 [mono-skia]: https://github.com/mono/skia
 [build-linux]: https://github.com/mono/SkiaSharp/wiki/Building-on-Linux
-[code-diff]: https://github.com/mono/SkiaSharp/compare/v1.68.3...v2.80.0-preview.12
+[code-diff]: https://github.com/mono/SkiaSharp/compare/v1.68.3...v2.80.0-preview.14
 [project]: https://github.com/mono/SkiaSharp/projects/28
 [milestone]: https://github.com/mono/SkiaSharp/milestone/36
-[nuget-skiasharp]: https://www.nuget.org/packages/SkiaSharp/2.80.0-preview.12
-[nuget-views]: https://www.nuget.org/packages/SkiaSharp.Views/2.80.0-preview.12
-[nuget-forms]: https://www.nuget.org/packages/SkiaSharp.Views.Forms/2.80.0-preview.12
-[nuget-harfbuzz]: https://www.nuget.org/packages/HarfBuzzSharp/2.6.1.5-preview.12
-[nuget-skiaharf]: https://www.nuget.org/packages/SkiaSharp.HarfBuzz/2.80.0-preview.12
-[nuget-skiasvk]: https://www.nuget.org/packages/SkiaSharp.Vulkan.SharpVk/2.80.0-preview.12
+[nuget-skiasharp]: https://www.nuget.org/packages/SkiaSharp/2.80.0-preview.14
+[nuget-views]: https://www.nuget.org/packages/SkiaSharp.Views/2.80.0-preview.14
+[nuget-forms]: https://www.nuget.org/packages/SkiaSharp.Views.Forms/2.80.0-preview.14
+[nuget-harfbuzz]: https://www.nuget.org/packages/HarfBuzzSharp/2.6.1.5-preview.14
+[nuget-skiaharf]: https://www.nuget.org/packages/SkiaSharp.HarfBuzz/2.80.0-preview.14
+[nuget-skiasvk]: https://www.nuget.org/packages/SkiaSharp.Vulkan.SharpVk/2.80.0-preview.14
 [ci]: https://dev.azure.com/xamarin/public/_build/results?buildId=19988
 [release-ci]: https://dev.azure.com/devdiv/DevDiv/_build/results?buildId=3788809
 [change-skiasharp]: changelogs/SkiaSharp/2.80.0
