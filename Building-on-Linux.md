@@ -79,6 +79,12 @@ docker build --tag <custom-tag> .
 docker run --rm --name <custom-name> --volume $(pwd):/work <custom-tag> /bin/bash ./bootstrapper.sh -t external-linux --variant=<friendly-name> <additional-args>
 ```
 
+> The `--variant` is just to set the folder name in the `./output/native` directory.
+
+> By default, the `--gn` and `--ninja` points to the tools that skia downloads. For some platforms, this needs to be installed inside the Docker container and then the path to them needs to be set using the arguments.
+
+> `-buildarch` is used to determine which architecture to build.
+
 For example:
 
 ```sh
@@ -86,7 +92,5 @@ cd scripts/Docker/alpine/amd64
 docker build --tag skiasharp-alpine .
 docker run --rm --name skiasharp-alpine --volume $(pwd):/work skiasharp-alpine /bin/bash ./bootstrapper.sh -t external-linux --variant=alpine --buildarch=x64 --gn=gn --ninja=ninja
 ```
-
-> The `--variant` is just to set the folder name in the `./output/native` directory.
 
 > One current "limitation" of the process is that the container needs to have mono installed to run Cake. This most probably will change in the future, but the Cake file is needed to ensure that all the variables and checks are done.
