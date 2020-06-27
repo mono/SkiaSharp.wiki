@@ -74,8 +74,7 @@ All you really need is Docker installed on the development machine. You can easi
 Once everything is installed and the source is cloned, run `docker build` on your Dockerfile:
 
 ```sh
-cd <path-to-dockerfile-dir>
-docker build --tag <custom-tag> .
+(cd <path-to-dockerfile-dir> && docker build --tag <custom-tag> .)
 docker run --rm --name <custom-name> --volume $(pwd):/work <custom-tag> /bin/bash ./bootstrapper.sh -t external-linux --variant=<friendly-name> <additional-args>
 ```
 
@@ -88,8 +87,7 @@ docker run --rm --name <custom-name> --volume $(pwd):/work <custom-tag> /bin/bas
 For example:
 
 ```sh
-cd scripts/Docker/alpine/amd64
-docker build --tag skiasharp-alpine .
+(cd scripts/Docker/alpine/amd64 && docker build --tag skiasharp-alpine .)
 docker run --rm --name skiasharp-alpine --volume $(pwd):/work skiasharp-alpine /bin/bash ./bootstrapper.sh -t external-linux --variant=alpine --buildarch=x64 --gn=gn --ninja=ninja
 ```
 
