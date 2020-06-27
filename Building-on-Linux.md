@@ -64,3 +64,27 @@ To build other types of linux-y binaries, you can tweak the `--args` value. Some
    `--args='... extra_ldflags=[ "..." ] ...'`
  - adding assembler flags:  
    `--args='... extra_asmflags=[ "..." ] ...'`
+
+## Docker
+
+Building for arbitrary versions and distros of Linux is often hard on a single machine. Using Docker containers to actually do the build means that you can build anything, without actually using your configuration. And then, that Dockerfile can be sent in as a PR so the SkiaSharp CI builds it for you.
+
+All you really need is Docker installed on the development machine. You can easily use Linux or even [WSL 2 with Docker configured](https://docs.docker.com/docker-for-windows/wsl/).
+
+Once everything is installed and the source is cloned, run `docker build` on your Dockerfile:
+
+```sh
+cd <path-to-dockerfile-dir>
+docker build --tag <custom-tag> .
+docker run --rm --name <custom-name> --volume $(pwd):/work <custom-tag> /bin/bash ./bootstrapper.sh -t external-linux <additional-args>
+```
+
+For example:
+
+```sh
+cd scripts/Docker/alpine/amd64
+docker build --tag skiasharp-alpine .
+docker run --rm --name skiasharp-alpine --volume $(pwd):/work skiasharp-alpine /bin/bash ./bootstrapper.sh -t external-linux --buildarch=x64 --gn=gn --ninja=ninja --variant=alpine
+```
+
+> One current "limitation" of the process is that the container needs to have mono installed to run Cake. This most probably will change in the future, but the Cake file is needed to ensure that all the variables and checks are done.
