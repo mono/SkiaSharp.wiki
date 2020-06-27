@@ -92,3 +92,9 @@ docker run --rm --name skiasharp-alpine --volume $(pwd):/work skiasharp-alpine /
 ```
 
 > One current "limitation" of the process is that the container needs to have mono installed to run Cake. This most probably will change in the future, but the Cake file is needed to ensure that all the variables and checks are done.
+
+> If you are building locally, the ownership of the files will probably wrong, you could run:
+> ```
+> chown -R $(id -u):$(id -g) .
+> ```
+> Or you can [configure your container](https://vsupalov.com/docker-shared-permissions/) to use your user
