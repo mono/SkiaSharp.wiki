@@ -18,7 +18,7 @@ A cross-platform 2D graphics API for .NET platforms based on Google's Skia Graph
     - This includes both UWP and Win32 platforms
  - **Alpine / musl support for Linux**
     - This includes both the standard and no-dependency builds
- - **WASM library for testing**
+ - **WASM library _(for testing)_**
     - This is just the native .a file for now that has to be manually (or using a framework tooling such as Uno) linked.
  - Support for Vulkan backends **[[@tuccio](https://github.com/tuccio)]** **[[@MarchingCube](https://github.com/MarchingCube)]**
     - Supported on Android, Windows and Linux
