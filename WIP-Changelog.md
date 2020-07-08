@@ -16,6 +16,8 @@ A cross-platform 2D graphics API for .NET platforms based on Google's Skia Graph
     - All native changelogs [here][change-skia]
  - **ARM64 support for Windows**
     - This includes both UWP and Win32 platforms
+ - **ARM / ARM64 support for Linux**
+    - This means Raspberry Pi!
  - **Alpine / musl support for Linux**
     - This includes both the standard and no-dependency builds
  - **WASM library _(for testing)_**
