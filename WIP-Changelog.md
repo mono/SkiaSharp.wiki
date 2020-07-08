@@ -66,7 +66,7 @@ A cross-platform 2D graphics API for .NET platforms based on Google's Skia Graph
 
 ### Known Issues
 
- - Not quite an issue, but still something to be aware of: https://github.com/microsoft/microsoft-ui-xaml/issues/1446
+ - Not quite an issue, but still something to be aware of: [microsoft/microsoft-ui-xaml#1446](https://github.com/microsoft/microsoft-ui-xaml/issues/1446)
    > API __CxxFrameHandler4 in vcruntime140_1_app.dll is not supported for this application type. libGLESv2.dll calls this API.  
    > API __CxxFrameHandler4 in vcruntime140_1_app.dll is not supported for this application type. libSkiaSharp.dll calls this API.
 
@@ -104,7 +104,7 @@ A library for text shaping, which is the process of converting Unicode text to g
 
 ### Changes
 
- - None yet
+ - None
 
 ### Links
 
