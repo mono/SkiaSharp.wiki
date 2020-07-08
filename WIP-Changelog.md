@@ -51,7 +51,7 @@ A cross-platform 2D graphics API for .NET platforms based on Google's Skia Graph
  - `SKPath.ToWinding()` can be used to convert the current path to a path that has a winding fill type
  - .NET Framework apps now properly load the 32/64 bit libraries, as well as support ARM
  - Several `SKImageFilter` factory methods now have additional overloads
- - Managed library now knows what version of the native library it supports, and will throw if an invalid library is used (#1252)
+ - Managed library now knows what version of the native library it supports, and will throw if an invalid library is used ([#1252](https://github.com/mono/SkiaSharp/pull/1252))
 
 ### Maintainence
 
@@ -141,7 +141,7 @@ Because working with pointers is not nice, especially when you have an already p
 
 ### Linux
 
-Because we love everyone in the Linux world just as well as the Microsoft and the Xamarin worlds, we have also included some pre-built Linux native binaries in a new, separate package (see #312):
+Because we love everyone in the Linux world just as well as the Microsoft and the Xamarin worlds, we have also included some pre-built Linux native binaries in a new, separate package (see [#312](https://github.com/mono/SkiaSharp/pull/312)):
 
 > `SkiaSharp.NativeAssets.Linux`
 
@@ -162,11 +162,11 @@ However, these binaries are known to work on many other platforms:
  - Many Musl distributions
  - Most Debian-based distros
 
-More builds can be requested by leaving a comment on #453, but you can easily build your own binaries by [following this guide][build-linux].
+More builds can be requested by leaving a comment on [#453](https://github.com/mono/SkiaSharp/pull/453), but you can easily build your own binaries by [following this guide][build-linux].
 
 ### Windows Nano Server
 
-We know the .NET Core containers are very cool to use, so we now have support for using the default Windows .NET Core Docker images (see #676):
+We know the .NET Core containers are very cool to use, so we now have support for using the default Windows .NET Core Docker images (see [#676](https://github.com/mono/SkiaSharp/pull/676)):
 
 > `SkiaSharp.NativeAssets.NanoServer`
 
