@@ -149,9 +149,20 @@ If you happen to be on an environment that does not have the ability to install 
 
 > `SkiaSharp.NativeAssets.Linux.NoDependencies`
 
-At the current time, it just contains a **Ubuntu 16.04 amd64** and an ***Alpine 3.9 amd64* build that should work on most Debian and Musl-based Linux distributions. More builds can be requested by leaving a comment on #453.
+At the current time, these packages support several platforms/architectures/distributions.
 
-If a specific platform is required, you can easily build your own binaries by [following this guide][build-linux].
+The base platforms are:
+ - Debian x64, ARM and ARM64
+ - Alpine x64
+
+However, these binaries are known to work on many other platforms:
+ - Red Hat Enterprise Linux
+ - CentOS
+ - Raspberry Pi
+ - Many Musl distributions
+ - Most Debian-based distros
+
+More builds can be requested by leaving a comment on #453, but you can easily build your own binaries by [following this guide][build-linux].
 
 ### Windows Nano Server
 
