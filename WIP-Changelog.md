@@ -20,7 +20,7 @@ A cross-platform 2D graphics API for .NET platforms based on Google's Skia Graph
     - This means Raspberry Pi!
  - **Alpine / musl support for Linux**
     - This includes both the standard and no-dependency builds
- - **WASM library _(for testing)_**
+ - **WASM static library _(experimental)_**
     - This is just the native .a file for now that has to be manually (or using a framework tooling such as Uno) linked.
  - Support for Vulkan backends **[[@tuccio](https://github.com/tuccio)]** **[[@MarchingCube](https://github.com/MarchingCube)]**
     - Supported on Android, Windows and Linux
@@ -65,11 +65,6 @@ A cross-platform 2D graphics API for .NET platforms based on Google's Skia Graph
 
 ### Known Issues
 
- - **Tizen is not yet supported (#1273)**
-    - The existing Tizen SDK does not have a new enough version of clang. We are working on this.
- - The "runtimes" folder for SkiaSharp and HarfBuzzSharp do contain all the platforms
-   - This is not so great when iOS appears for an ASP.NET Core app
-   - This will be fixed in https://github.com/mono/SkiaSharp/issues/1301
  - Not quite an issue, but still something to be aware of: https://github.com/microsoft/microsoft-ui-xaml/issues/1446
    > API __CxxFrameHandler4 in vcruntime140_1_app.dll is not supported for this application type. libGLESv2.dll calls this API.  
    > API __CxxFrameHandler4 in vcruntime140_1_app.dll is not supported for this application type. libSkiaSharp.dll calls this API.
