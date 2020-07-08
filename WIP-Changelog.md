@@ -22,7 +22,7 @@ A cross-platform 2D graphics API for .NET platforms based on Google's Skia Graph
     - This includes both the standard and no-dependency builds
  - **WASM static library _(experimental)_**
     - This is just the native .a file for now that has to be manually (or using a framework tooling such as Uno) linked.
-    - There is a helper package `SkiaSharp.NativeAssets.WebAssembly` that will provide a path to the actual static library (#1389)
+    - There is a helper package `SkiaSharp.NativeAssets.WebAssembly` that will provide a path to the actual static library ([#1389](https://github.com/mono/SkiaSharp/pull/1389))
  - Support for Vulkan backends **[[@tuccio](https://github.com/tuccio)]** **[[@MarchingCube](https://github.com/MarchingCube)]**
     - Supported on Android, Windows and Linux
     - New `GRVkBackendContext`, `GRVkImageInfo` and more types
