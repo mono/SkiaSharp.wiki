@@ -177,6 +177,14 @@ It is not quite perfect just yet, so the app project needs a little help (see [N
 <PackageReference Include="SkiaSharp.NativeAssets.NanoServer" />
 ```
 
+### Web Assembly (WASM)
+
+Because the .NET platform and tooling for web assembly is still evolving, we can't yet commit to a final packaging format. However, this does not mean that we cannot at least help get you started.
+
+To do this, we have pre-built a native static library for WASM that can be manually linked, or linked using a framework tooling such as Uno.. This library can be found in a new package that provides a path to the actual static library ([#1389](https://github.com/mono/SkiaSharp/pull/1389)):
+
+> SkiaSharp.NativeAssets.WebAssembly
+
 ## Samples
 
 There are a large set of samples that show many different features of SkiaSharp. They are broken up into two main groups:
