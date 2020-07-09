@@ -1,4 +1,4 @@
-m78+: https://github.com/google/skia/blob/master/RELEASE_NOTES.txt
+m78+: https://github.com/google/skia/blob/master/RELEASE_NOTES.txt _(all the new changes have been listed in one file since m78)_
 
 m77: https://docs.google.com/document/d/1VARTQGtKY6FI57i0jQt-PMDMR-5dD-3dTo0Pb9pJMHA
 
