@@ -2,9 +2,9 @@
 
 Preview Feed: https://nugetized.blob.core.windows.net/skiasharp-eap/index.json
 
-Changes: https://github.com/mono/SkiaSharp/compare/v1.68.3...master
+Changes: https://github.com/mono/SkiaSharp/compare/v2.80.0...master
 
-> Current prerelease: `2.80.0-preview.49`
+> Current prerelease: `2.80.0`
 
 ## SkiaSharp
 
@@ -164,6 +164,8 @@ However, these binaries are known to work on many other platforms:
 
 More builds can be requested by leaving a comment on [#453](https://github.com/mono/SkiaSharp/pull/453), but you can easily build your own binaries by [following this guide][build-linux].
 
+[NuGet][nuget-linux]
+
 ### Windows Nano Server
 
 We know the .NET Core containers are very cool to use, so we now have support for using the default Windows .NET Core Docker images (see [#676](https://github.com/mono/SkiaSharp/pull/676)):
@@ -177,13 +179,17 @@ It is not quite perfect just yet, so the app project needs a little help (see [N
 <PackageReference Include="SkiaSharp.NativeAssets.NanoServer" />
 ```
 
+[NuGet][nuget-nano]
+
 ### Web Assembly (WASM)
 
 Because the .NET platform and tooling for web assembly is still evolving, we can't yet commit to a final packaging format. However, this does not mean that we cannot at least help get you started.
 
-To do this, we have pre-built a native static library for WASM that can be manually linked, or linked using a framework tooling such as Uno.. This library can be found in a new package that provides a path to the actual static library ([#1389](https://github.com/mono/SkiaSharp/pull/1389)):
+To do this, we have pre-built a native static library for WASM that can be manually linked, or linked using a framework tooling such as Uno. This library can be found in a new package that provides a path to the actual static library ([#1389](https://github.com/mono/SkiaSharp/pull/1389)):
 
-> SkiaSharp.NativeAssets.WebAssembly
+> `SkiaSharp.NativeAssets.WebAssembly`
+
+[NuGet][nuget-wasm]
 
 ## Samples
 
@@ -196,17 +202,20 @@ All the samples that have been built and tested for this version of SkiaSharp ca
 
 [mono-skia]: https://github.com/mono/skia
 [build-linux]: https://github.com/mono/SkiaSharp/wiki/Building-on-Linux
-[code-diff]: https://github.com/mono/SkiaSharp/compare/v1.68.3...v2.80.0-preview.24
+[code-diff]: https://github.com/mono/SkiaSharp/compare/v1.68.3...v2.80.0
 [project]: https://github.com/mono/SkiaSharp/projects/28
 [milestone]: https://github.com/mono/SkiaSharp/milestone/36
-[nuget-skiasharp]: https://www.nuget.org/packages/SkiaSharp/2.80.0-preview.24
-[nuget-views]: https://www.nuget.org/packages/SkiaSharp.Views/2.80.0-preview.24
-[nuget-forms]: https://www.nuget.org/packages/SkiaSharp.Views.Forms/2.80.0-preview.24
-[nuget-harfbuzz]: https://www.nuget.org/packages/HarfBuzzSharp/2.6.1.5-preview.24
-[nuget-skiaharf]: https://www.nuget.org/packages/SkiaSharp.HarfBuzz/2.80.0-preview.24
-[nuget-skiasvk]: https://www.nuget.org/packages/SkiaSharp.Vulkan.SharpVk/2.80.0-preview.24
-[ci]: https://dev.azure.com/xamarin/public/_build/results?buildId=19988
-[release-ci]: https://dev.azure.com/devdiv/DevDiv/_build/results?buildId=3788809
+[nuget-skiasharp]: https://www.nuget.org/packages/SkiaSharp/2.80.0
+[nuget-views]: https://www.nuget.org/packages/SkiaSharp.Views/2.80.0
+[nuget-forms]: https://www.nuget.org/packages/SkiaSharp.Views.Forms/2.80.0
+[nuget-harfbuzz]: https://www.nuget.org/packages/HarfBuzzSharp/2.6.1.5
+[nuget-skiaharf]: https://www.nuget.org/packages/SkiaSharp.HarfBuzz/2.80.0
+[nuget-skiasvk]: https://www.nuget.org/packages/SkiaSharp.Vulkan.SharpVk/2.80.0
+[nuget-linux]: https://www.nuget.org/packages/SkiaSharp.NativeAssets.Linux/2.80.0
+[nuget-nano]: https://www.nuget.org/packages/SkiaSharp.NativeAssets.NanoServer/2.80.0
+[nuget-wasm]: https://www.nuget.org/packages/SkiaSharp.NativeAssets.WebAssembly/2.80.0
+[ci]: https://dev.azure.com/xamarin/public/_build/results?buildId=
+[release-ci]: https://dev.azure.com/devdiv/DevDiv/_build/results?buildId=3874493
 [change-skiasharp]: changelogs/SkiaSharp/2.80.0
 [change-views]: changelogs/SkiaSharp.Views/2.80.0
 [change-forms]: changelogs/SkiaSharp.Views.Forms/2.80.0
