@@ -2,9 +2,9 @@
 
 Preview Feed: https://nugetized.blob.core.windows.net/skiasharp-eap/index.json
 
-Changes: https://github.com/mono/SkiaSharp/compare/v2.80.0...master
+Changes: https://github.com/mono/SkiaSharp/compare/v2.80.1...master
 
-> Current prerelease: `2.80.0`
+> Current prerelease: `2.80.2-preview.9`
 
 ## SkiaSharp
 
@@ -12,57 +12,15 @@ A cross-platform 2D graphics API for .NET platforms based on Google's Skia Graph
 
 ### Major Changes
 
- - **Brand new skia version: milestone 80**
-    - All native changelogs [here][change-skia]
- - **ARM64 support for Windows**
-    - This includes both UWP and Win32 platforms
- - **ARM / ARM64 support for Linux**
-    - This means Raspberry Pi!
- - **Alpine / musl support for Linux**
-    - This includes both the standard and no-dependency builds
- - **WASM static library _(experimental)_**
-    - This is just the native .a file for now that has to be manually (or using a framework tooling such as Uno) linked.
-    - There is a helper package `SkiaSharp.NativeAssets.WebAssembly` that will provide a path to the actual static library ([#1389](https://github.com/mono/SkiaSharp/pull/1389))
- - Support for Vulkan backends **[[@tuccio](https://github.com/tuccio)]** **[[@MarchingCube](https://github.com/MarchingCube)]**
-    - Supported on Android, Windows and Linux
-    - New `GRVkBackendContext`, `GRVkImageInfo` and more types
- - `SKColorSpace` and related types have been reworked
-    - New type for accessing transfer functions and ICC profiles
-    - Removing usage of `SKMatrix44` since it is going to be obsolete soon
- - Text processing has been entirely re-written to use the new `SKFont` type under the hood
-    - `SKFont` is a text-related subset of `SKPaint`
-    - APIs based on `Span<T>` for almost zero-allocation processing
-    - `SKTextBlob` and `SKTextBlobBuilder` now focus on glyphs and only expose convenience members for text
- - Native libSkiaSharp for all platforms are no longer embedded in the dlls  
-    - Improves build performance
-    - Allows for better control when excluding native assets
+ - TODO
 
 ### Changes
 
- - Unifying some APIs
-    - Moving from `SKEncoding` to `SKTextEncoding`
-    - Moving away from `GRPixelConfig` to `SKColorType`
- - Improved the way GPU types are created and used
-    - `GRContext` and `GRGlInterface` have been streamlined
- - Several color space related types have been deprecated in favor of improved types
- - `SKCanvas.DrawTextOnPath` now has support for not warping characters **[[@Ziriax](https://github.com/Ziriax)]**
-    - Native support was dropped in skia, but we now also have a better implementation
- - `SKPaint` now supports getting and setting `SKColorF` (with or without a color space)
- - `SKPath.ToWinding()` can be used to convert the current path to a path that has a winding fill type
- - .NET Framework apps now properly load the 32/64 bit libraries, as well as support ARM
- - Several `SKImageFilter` factory methods now have additional overloads
- - Managed library now knows what version of the native library it supports, and will throw if an invalid library is used ([#1252](https://github.com/mono/SkiaSharp/pull/1252))
+ - TODO
 
 ### Maintainence
 
- - Brand new images! Sharper than skia, if I say so myself...
- - Minimum version of Windows for UWP is now 10.0.16299
- - Minimum version of .NET Framework for is now 4.6.2
- - Native artifacts for libSkiaSharp are no longer embedded into the managed .dlls
-    - Build performance improvement
-    - Easier to control
- - Samples updated to more modern libraries and code
- - Added code coverage to the build system
+ - TODO
 
 ### Known Issues
 
@@ -80,7 +38,7 @@ A set of pre-prepared UI views, panels and surfaces for drawing. One of these vi
 
 ### Changes
 
- - None yet
+ - TODO
 
 ### Links
 
@@ -92,7 +50,7 @@ A set of pre-prepared views for Xamarin.Forms, for fully cross-platform drawing 
 
 ### Changes
 
- - Minimum version of Xamarin.Forms is now 4.5+
+ - TODO
 
 ### Links
 
@@ -118,7 +76,7 @@ This package also adds some extension methods to `SKCanvas` to make drawing shap
 
 ### Changes
 
- - New overloads for `SKCanvas.DrawShapedText` to make simple cases easier
+ - TODO
 
 ### Links
 
@@ -130,8 +88,7 @@ Because working with pointers is not nice, especially when you have an already p
 
 ### Changes
 
- - Added `GRSharpVkBackendContext` to directly use SharpVk objects to construct the `GRVkBackendContext`
- - Added extensions methods for `GRVkExtensions` to make initialization easier when using SharpVk objects
+ - TODO
 
 ### Links
 
