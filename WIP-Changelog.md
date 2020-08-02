@@ -4,23 +4,27 @@ Preview Feed: https://nugetized.blob.core.windows.net/skiasharp-eap/index.json
 
 Changes: https://github.com/mono/SkiaSharp/compare/v2.80.1...master
 
-> Current prerelease: `2.80.2-preview.9`
+> Current prerelease: `2.80.2-preview.18`
 
 ## SkiaSharp
 
 A cross-platform 2D graphics API for .NET platforms based on Google's Skia Graphics Library. It provides a comprehensive 2D API that can be used across mobile, server and desktop models to render images.
 
-### Major Changes
-
- - TODO
-
 ### Changes
 
- - TODO
+ - Fixed origin parameter is ignored in `SKSurface.Create` **[[Ziriax](https://github.com/Ziriax)]**
+ - Fix issue when creating `SKData` from a non-seekable stream 
+ - Fix `NullReferenceException` in `SKCanvas.DrawTextOnPath` **[[Ziriax](https://github.com/Ziriax)]**
+ - Fix issues where the "no dependencies" builds were still using dependencies
+ - Add a replacement method for some obsoleted members
+ - Fix an issue when encoding a subset of some images
+ - Fix a few text rendering issues
+ - Fix the issue where SkiaSharp dependencies would not reach the final app
 
 ### Maintainence
 
- - TODO
+ - Passing `--configuration=debug` to the bootstrapper now generates a debug build
+ - Update samples and package versions
 
 ### Known Issues
 
@@ -38,7 +42,7 @@ A set of pre-prepared UI views, panels and surfaces for drawing. One of these vi
 
 ### Changes
 
- - TODO
+ - None yet.
 
 ### Links
 
@@ -50,11 +54,24 @@ A set of pre-prepared views for Xamarin.Forms, for fully cross-platform drawing 
 
 ### Changes
 
- - TODO
+ - Some performance improvements for Forms
 
 ### Links
 
 [NuGet][nuget-forms] **|** [Changelog][change-forms]
+
+## SkiaSharp.Views.Uno
+
+A set of pre-prepared views for Uno Platform, for fully cross-platform drawing code. Current support is just a CPU surface for Android, iOS and macOS, with WASM support under way in a PR (#1333). GPU surfaces are also coming soon.
+
+### Changes
+
+ - Added the Uno Platform CPU views for WASM **[[jeromelaban](https://github.com/jeromelaban)]** **[[ghuntley](https://github.com/ghuntley)]** **[[MartinZikmund](https://github.com/MartinZikmund)]**
+ - Added GPU views for Android, iOS, macOS and WASM
+
+### Links
+
+[NuGet][nuget-uno] **|** [Changelog][change-uno]
 
 ## HarfBuzzSharp
 
@@ -62,7 +79,7 @@ A library for text shaping, which is the process of converting Unicode text to g
 
 ### Changes
 
- - None
+ - None yet.
 
 ### Links
 
@@ -76,7 +93,7 @@ This package also adds some extension methods to `SKCanvas` to make drawing shap
 
 ### Changes
 
- - TODO
+ - None yet.
 
 ### Links
 
@@ -88,7 +105,7 @@ Because working with pointers is not nice, especially when you have an already p
 
 ### Changes
 
- - TODO
+ - None yet.
 
 ### Links
 
@@ -171,6 +188,7 @@ All the samples that have been built and tested for this version of SkiaSharp ca
 [nuget-linux]: https://www.nuget.org/packages/SkiaSharp.NativeAssets.Linux/2.80.0
 [nuget-nano]: https://www.nuget.org/packages/SkiaSharp.NativeAssets.NanoServer/2.80.0
 [nuget-wasm]: https://www.nuget.org/packages/SkiaSharp.NativeAssets.WebAssembly/2.80.0
+[nuget-uno]: https://www.nuget.org/packages/SkiaSharp.Views.Uno/2.80.1
 [ci]: https://dev.azure.com/xamarin/public/_build/results?buildId=
 [release-ci]: https://dev.azure.com/devdiv/DevDiv/_build/results?buildId=3874493
 [change-skiasharp]: changelogs/SkiaSharp/2.80.0
@@ -179,5 +197,6 @@ All the samples that have been built and tested for this version of SkiaSharp ca
 [change-harfbuzz]: changelogs/HarfBuzzSharp/2.6.1.5
 [change-skiaharf]: changelogs/SkiaSharp.HarfBuzz/2.80.0
 [change-skiasvk]: changelogs/SkiaSharp.Vulkan.SharpVk/2.80.0
+[change-uno]: changelogs/SkiaSharp.Views.Uno/2.80.1
 [change-skia]: https://github.com/mono/SkiaSharp/wiki/Native-Changelogs
 [sharpvk]: https://github.com/FacticiusVir/SharpVk
