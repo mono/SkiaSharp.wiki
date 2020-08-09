@@ -30,7 +30,7 @@ In many cases, you just want to fix a bug in the managed code. If this is the ca
 
 **Windows Dependencies:**
  - Windows 10 Fall Creators Update _(build 16299 / version 1709)_
- - [Visual Studio 2017+](https://visualstudio.microsoft.com/vs/)
+ - [Visual Studio 2019+](https://visualstudio.microsoft.com/vs/)
     - .NET desktop development
     - Universal Windows Platform development
        - Windows 10 SDK (10.0.16299)
