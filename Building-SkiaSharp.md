@@ -39,8 +39,8 @@ In many cases, you just want to fix a bug in the managed code. If this is the ca
        - Android SDK platform for API level 19 _(KitKat / version 4.4)_
     - .NET Core cross-platform development
     - Individual components
-       - .NET Framework 4.7 SDK
-       - .NET Framework 4.7 targeting pack
+       - .NET Framework 4.6.2 SDK
+       - .NET Framework 4.6.2 targeting pack
  - [GTK# 2.12](https://xamarin.azureedge.net/GTKforWindows/Windows/gtk-sharp-2.12.45.msi)
 
 ### Preparation
