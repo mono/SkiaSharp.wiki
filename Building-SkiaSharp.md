@@ -51,13 +51,18 @@ The latest master build bits can be downloaded by running the `externals-downloa
 > .\bootstrapper.ps1 -t externals-download
 ```
 
-If you need a specific build, you can specify the build ID from DevOps: https://dev.azure.com/xamarin/public/_build?definitionId=4
-
-Typically, you would be working on the master branch, so you can filter by that branch and successful builds. Once you have a build ID, you can run the bootstrapper to download and extract the files:
+If you need a specific build, you can specify the commit SHA from the git history:
 
 ```
-> .\bootstrapper.ps1 -t externals-download --azureBuildId=<build-id>
+> .\bootstrapper.ps1 -t externals-download --gitSha=<git-sha>
 ```
+
+If you want the latest from a specific branch, you can also pass the branch name:
+
+```
+> .\bootstrapper.ps1 -t externals-download --gitBranch=<git-branch>
+```
+
 
 ### Making Changes
 
@@ -119,6 +124,6 @@ In addition to a few extra dependencies, the [Managed-Only build dependencies](#
 ## Generating Documentation
 
 ```
-.\bootstrapper.ps1 -t docs-download-output [--azureBuildId=<build-id>]
+.\bootstrapper.ps1 -t docs-download-output [--gitSha=<git-sha> | --gitBranch=<git-branch>]
 .\bootstrapper.ps1 -t update-docs
 ```
