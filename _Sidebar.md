@@ -1,7 +1,7 @@
 Using
 
-[Native Assets for Linux](https://github.com/mono/SkiaSharp/wiki/SkiaSharp-Native-Assets-for-Linux)
-[Views Support Matrix](https://github.com/mono/SkiaSharp/wiki/Views-Support-Matrix)
+ - [Native Assets for Linux](https://github.com/mono/SkiaSharp/wiki/SkiaSharp-Native-Assets-for-Linux)
+ - [Views Support Matrix](https://github.com/mono/SkiaSharp/wiki/Views-Support-Matrix)
 
 Building
 
