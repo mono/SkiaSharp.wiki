@@ -47,18 +47,18 @@ That should be it, but a simple project would be:
     <!-- the set of TFMs this code is for -->
     <TargetFrameworks>netstandard1.3;netstandard2.0</TargetFrameworks>
     <!-- the assembly name -->
-    <AssemblyName>SkiaSharp.Views.Forms</AssemblyName>
+    <AssemblyName>SkiaSharp.Views.MyNewFramework</AssemblyName>
     <!-- the root namespace for any generated things -->
-    <RootNamespace>SkiaSharp.Views.Forms</RootNamespace>
+    <RootNamespace>SkiaSharp.Views.MyNewFramework</RootNamespace>
     <!-- skip [or not] strong naming -->
     <SignAssembly>false</SignAssembly>
     <!-- the NuGet ID for this assembly -->
-    <PackagingGroup>SkiaSharp.Views.Forms</PackagingGroup>
+    <PackagingGroup>SkiaSharp.Views.MyNewFramework</PackagingGroup>
   </PropertyGroup>
 
   <ItemGroup>
     <!-- pull in any libraries and frameworks -->
-    <PackageReference Include="Xamarin.Forms" Version="4.5.0.725" />
+    <PackageReference Include="MyNewFramework" Version="3.5.0" />
   </ItemGroup>
 
   <ItemGroup>
@@ -68,12 +68,12 @@ That should be it, but a simple project would be:
 
   <ItemGroup>
     <!-- include any additional files for the final NuGet -->
-    <None Include="nuget\build\net462\SkiaSharp.Views.Forms.targets" Link="nuget\build\$(TargetFramework)\SkiaSharp.Views.Forms.targets" />
+    <None Include="nuget\build\SkiaSharp.Views.MyNewFramework.targets" Link="nuget\build\$(TargetFramework)\SkiaSharp.Views.MyNewFramework.targets" />
   </ItemGroup>
 
   <ItemGroup>
     <!-- include any shared files -->
-    <Compile Include="..\SkiaSharp.Views.Forms.Shared\**\*.cs" Link="%(RecursiveDir)%(Filename)%(Extension)" />
+    <Compile Include="..\SkiaSharp.Views.MyNewFramework.Shared\**\*.cs" Link="%(RecursiveDir)%(Filename)%(Extension)" />
   </ItemGroup>
 
 </Project>
@@ -89,14 +89,14 @@ All the NuGets are built from a "enhanced" .nuspec file which supports more feat
   <metadata>
 
     <!-- the NuGet ID -->
-    <id>SkiaSharp.Views.Forms</id>
+    <id>SkiaSharp.Views.MyNewFramework</id>
     <!-- the NuGet version, automatically updated to the VERSIONS.txt value -->
     <version>1.0.0</version>
 
     <dependencies>
       <group targetFramework="netstandard1.3">
         <!-- frameworks and libraries NOT in this repo need explicit versions -->
-        <dependency id="Xamarin.Forms" version="4.5.0.725" />
+        <dependency id="MyNewFramework" version="3.5.0" />
         <!-- dependencies IN this repo are automatically updated -->
         <dependency id="SkiaSharp" version="1.0.0" />
       </group>
@@ -106,10 +106,10 @@ All the NuGets are built from a "enhanced" .nuspec file which supports more feat
   <files>
 
     <!-- no need for the `target` attribute if the value is the same as the src -->
-    <file src="lib/netstandard1.3/SkiaSharp.Views.Forms.dll" />
+    <file src="lib/netstandard1.3/SkiaSharp.Views.MyNewFramework.dll" />
 
     <!-- some assemblies are only built on some HOST platforms, so specify which of "windows,macos,linux" is supported -->
-    <file platform="macos,windows" src="lib/monoandroid1.0/SkiaSharp.Views.Forms.dll" />
+    <file platform="macos,windows" src="lib/monoandroid1.0/SkiaSharp.Views.MyNewFramework.dll" />
 
   </files>
 </package>
