@@ -9,6 +9,7 @@ Building
  - [Building on Linux](https://github.com/mono/SkiaSharp/wiki/Building-on-Linux)
  - [Building on Linux (LEGACY)](https://github.com/mono/SkiaSharp/wiki/Building-on-Linux-(LEGACY))
  - [Creating Bindings](https://github.com/mono/SkiaSharp/wiki/Creating-Bindings)
+ - [Creating Libraries](https://github.com/mono/SkiaSharp/wiki/Creating-New-Libraries)
  - [Writing Docs](https://github.com/mono/SkiaSharp/wiki/Writing-Docs)
 
 Docs
