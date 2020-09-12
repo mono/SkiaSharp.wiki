@@ -12,14 +12,19 @@ A cross-platform 2D graphics API for .NET platforms based on Google's Skia Graph
 
 ### Changes
 
+ - Added several memory debugging members to `GRContext` and the new `SKGraphics` and `SKTraceMemoryDump`
  - Fixed origin parameter is ignored in `SKSurface.Create` **[[Ziriax](https://github.com/Ziriax)]**
- - Fix issue when creating `SKData` from a non-seekable stream 
- - Fix `NullReferenceException` in `SKCanvas.DrawTextOnPath` **[[Ziriax](https://github.com/Ziriax)]**
- - Fix issues where the "no dependencies" builds were still using dependencies
- - Add a replacement method for some obsoleted members
- - Fix an issue when encoding a subset of some images
- - Fix a few text rendering issues
- - Fix the issue where SkiaSharp dependencies would not reach the final app
+ - Fixed the exception when creating `SKData` from a non-seekable stream 
+ - Fixed the `NullReferenceException` in `SKCanvas.DrawTextOnPath` **[[Ziriax](https://github.com/Ziriax)]**
+ - Fixed the issues where the "no dependencies" builds were still using dependencies
+ - Added a replacement method for some obsoleted members
+ - Fixed an issue when encoding a subset of some images
+ - Fixed a few text rendering issues and crashes
+ - Fixed the issue where the native binaries would not reach the final app when only referenced as a transitive dependency
+ - Fixed the `DllNotFoundException` when running in ASP.NET
+ - Fixed the invalid interop on WASM for some methods
+ - Fixed an issue with layering in `SKCanvas.DrawPoint`
+ - Fixed the issue where encoding an image subset sometimes encoded the entire original image
 
 ### Maintainence
 
@@ -42,7 +47,7 @@ A set of pre-prepared UI views, panels and surfaces for drawing. One of these vi
 
 ### Changes
 
- - None yet.
+ - Added extension methods to convert between the native colors and `SKColorF`
 
 ### Links
 
@@ -55,6 +60,7 @@ A set of pre-prepared views for Xamarin.Forms, for fully cross-platform drawing 
 ### Changes
 
  - Some performance improvements for Forms
+ - Added extension methods to convert between the Xamarin.Forms `Color` and `SKColorF`
 
 ### Links
 
@@ -67,7 +73,7 @@ A set of pre-prepared views for Uno Platform, for fully cross-platform drawing c
 ### Changes
 
  - Added the Uno Platform CPU views for WASM **[[jeromelaban](https://github.com/jeromelaban)]** **[[ghuntley](https://github.com/ghuntley)]** **[[MartinZikmund](https://github.com/MartinZikmund)]**
- - Added GPU views for Android, iOS, macOS and WASM
+ - Added the GPU view (`SKSwapChainPanel`) for Android, iOS, macOS and WASM
 
 ### Links
 
@@ -79,7 +85,7 @@ A library for text shaping, which is the process of converting Unicode text to g
 
 ### Changes
 
- - None yet.
+ - Fixed the issue where the native binaries would not reach the final app when only referenced as a transitive dependency
 
 ### Links
 
@@ -176,27 +182,27 @@ All the samples that have been built and tested for this version of SkiaSharp ca
 
 [mono-skia]: https://github.com/mono/skia
 [build-linux]: https://github.com/mono/SkiaSharp/wiki/Building-on-Linux
-[code-diff]: https://github.com/mono/SkiaSharp/compare/v1.68.3...v2.80.0
-[project]: https://github.com/mono/SkiaSharp/projects/28
-[milestone]: https://github.com/mono/SkiaSharp/milestone/36
-[nuget-skiasharp]: https://www.nuget.org/packages/SkiaSharp/2.80.0
-[nuget-views]: https://www.nuget.org/packages/SkiaSharp.Views/2.80.0
-[nuget-forms]: https://www.nuget.org/packages/SkiaSharp.Views.Forms/2.80.0
-[nuget-harfbuzz]: https://www.nuget.org/packages/HarfBuzzSharp/2.6.1.5
-[nuget-skiaharf]: https://www.nuget.org/packages/SkiaSharp.HarfBuzz/2.80.0
-[nuget-skiasvk]: https://www.nuget.org/packages/SkiaSharp.Vulkan.SharpVk/2.80.0
-[nuget-linux]: https://www.nuget.org/packages/SkiaSharp.NativeAssets.Linux/2.80.0
-[nuget-nano]: https://www.nuget.org/packages/SkiaSharp.NativeAssets.NanoServer/2.80.0
-[nuget-wasm]: https://www.nuget.org/packages/SkiaSharp.NativeAssets.WebAssembly/2.80.0
-[nuget-uno]: https://www.nuget.org/packages/SkiaSharp.Views.Uno/2.80.1
+[code-diff]: https://github.com/mono/SkiaSharp/compare/v1.68.1...v2.80.2
+[project]: https://github.com/mono/SkiaSharp/projects/37
+[milestone]: https://github.com/mono/SkiaSharp/milestone/38
+[nuget-skiasharp]: https://www.nuget.org/packages/SkiaSharp/2.80.2
+[nuget-views]: https://www.nuget.org/packages/SkiaSharp.Views/2.80.2
+[nuget-forms]: https://www.nuget.org/packages/SkiaSharp.Views.Forms/2.80.2
+[nuget-harfbuzz]: https://www.nuget.org/packages/HarfBuzzSharp/2.6.1.7
+[nuget-skiaharf]: https://www.nuget.org/packages/SkiaSharp.HarfBuzz/2.80.2
+[nuget-skiasvk]: https://www.nuget.org/packages/SkiaSharp.Vulkan.SharpVk/2.80.2
+[nuget-linux]: https://www.nuget.org/packages/SkiaSharp.NativeAssets.Linux/2.80.2
+[nuget-nano]: https://www.nuget.org/packages/SkiaSharp.NativeAssets.NanoServer/2.80.2
+[nuget-wasm]: https://www.nuget.org/packages/SkiaSharp.NativeAssets.WebAssembly/2.80.2
+[nuget-uno]: https://www.nuget.org/packages/SkiaSharp.Views.Uno/2.80.2
 [ci]: https://dev.azure.com/xamarin/public/_build/results?buildId=
-[release-ci]: https://dev.azure.com/devdiv/DevDiv/_build/results?buildId=3874493
-[change-skiasharp]: changelogs/SkiaSharp/2.80.0
-[change-views]: changelogs/SkiaSharp.Views/2.80.0
-[change-forms]: changelogs/SkiaSharp.Views.Forms/2.80.0
-[change-harfbuzz]: changelogs/HarfBuzzSharp/2.6.1.5
-[change-skiaharf]: changelogs/SkiaSharp.HarfBuzz/2.80.0
-[change-skiasvk]: changelogs/SkiaSharp.Vulkan.SharpVk/2.80.0
-[change-uno]: changelogs/SkiaSharp.Views.Uno/2.80.1
+[release-ci]: https://dev.azure.com/devdiv/DevDiv/_build/results?buildId=4055992
+[change-skiasharp]: changelogs/SkiaSharp/2.80.2
+[change-views]: changelogs/SkiaSharp.Views/2.80.2
+[change-forms]: changelogs/SkiaSharp.Views.Forms/2.80.2
+[change-harfbuzz]: changelogs/HarfBuzzSharp/2.6.1.7
+[change-skiaharf]: changelogs/SkiaSharp.HarfBuzz/2.80.2
+[change-skiasvk]: changelogs/SkiaSharp.Vulkan.SharpVk/2.80.2
+[change-uno]: changelogs/SkiaSharp.Views.Uno/2.80.2
 [change-skia]: https://github.com/mono/SkiaSharp/wiki/Native-Changelogs
 [sharpvk]: https://github.com/FacticiusVir/SharpVk
