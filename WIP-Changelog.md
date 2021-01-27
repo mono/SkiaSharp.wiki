@@ -2,9 +2,9 @@
 
 Preview Feed: https://nugetized.blob.core.windows.net/skiasharp-eap/index.json
 
-Changes: https://github.com/mono/SkiaSharp/compare/v2.80.1...master
+Changes: https://github.com/mono/SkiaSharp/compare/v2.80.2...master
 
-> Current prerelease: `2.80.2-preview.18`
+> Current prerelease: `2.80.2-preview.24`
 
 ## SkiaSharp
 
@@ -12,24 +12,15 @@ A cross-platform 2D graphics API for .NET platforms based on Google's Skia Graph
 
 ### Changes
 
- - Added several memory debugging members to `GRContext` and the new `SKGraphics` and `SKTraceMemoryDump`
- - Fixed origin parameter is ignored in `SKSurface.Create` **[[Ziriax](https://github.com/Ziriax)]**
- - Fixed the exception when creating `SKData` from a non-seekable stream 
- - Fixed the `NullReferenceException` in `SKCanvas.DrawTextOnPath` **[[Ziriax](https://github.com/Ziriax)]**
- - Fixed the issues where the "no dependencies" builds were still using dependencies
- - Added a replacement method for some obsoleted members
- - Fixed an issue when encoding a subset of some images
- - Fixed a few text rendering issues and crashes
- - Fixed the issue where the native binaries would not reach the final app when only referenced as a transitive dependency
- - Fixed the `DllNotFoundException` when running in ASP.NET
- - Fixed the invalid interop on WASM for some methods
- - Fixed an issue with layering in `SKCanvas.DrawPoint`
- - Fixed the issue where encoding an image subset sometimes encoded the entire original image
-
-### Maintainence
-
- - Passing `--configuration=debug` to the bootstrapper now generates a debug build
- - Update samples and package versions
+ - Added support for serializing and deserializing SKPicture
+ - Exposed the API for creating an ANGLE GRGlInterface
+ - Fixed incorrect processing of Exif SubIFD which resulted in incorrectly rotated images
+ - Fixed font loading on iOS
+ - Improved memory management when copying streams internally
+ - Added support for a wider range of Emscripten versions
+ - Updated MSBuild.Sdk.Extras to support .NET 5
+ - Improved support for older VS versions
+ - Updated Tizen tooling and compilers
 
 ### Known Issues
 
@@ -47,7 +38,7 @@ A set of pre-prepared UI views, panels and surfaces for drawing. One of these vi
 
 ### Changes
 
- - Added extension methods to convert between the native colors and `SKColorF`
+ - None yet.
 
 ### Links
 
@@ -59,8 +50,7 @@ A set of pre-prepared views for Xamarin.Forms, for fully cross-platform drawing 
 
 ### Changes
 
- - Some performance improvements for Forms
- - Added extension methods to convert between the Xamarin.Forms `Color` and `SKColorF`
+ - None yet.
 
 ### Links
 
@@ -72,8 +62,7 @@ A set of pre-prepared views for Uno Platform, for fully cross-platform drawing c
 
 ### Changes
 
- - Added the Uno Platform CPU views for WASM **[[jeromelaban](https://github.com/jeromelaban)]** **[[ghuntley](https://github.com/ghuntley)]** **[[MartinZikmund](https://github.com/MartinZikmund)]**
- - Added the GPU view (`SKSwapChainPanel`) for Android, iOS, macOS and WASM
+ - Added support for Uno Platform v3+
 
 ### Links
 
@@ -85,7 +74,8 @@ A library for text shaping, which is the process of converting Unicode text to g
 
 ### Changes
 
- - Fixed the issue where the native binaries would not reach the final app when only referenced as a transitive dependency
+ - All p/invokes are now generated using a tool
+ - Added support for WASM
 
 ### Links
 
