@@ -12,8 +12,10 @@ A cross-platform 2D graphics API for .NET platforms based on Google's Skia Graph
 
 ### Changes
 
- - Added support for serializing and deserializing SKPicture
- - Exposed the API for creating an ANGLE GRGlInterface
+ - Added support for serializing and deserializing `SKPicture`
+ - Added support for creating Metal surfaces and contexts on iOS and macOS
+ - Exposed the API for creating an ANGLE `GRGlInterface`
+ - Added overloads for `GRContext` construction that allow for better control using the `GRContextOptions` parameter
  - Fixed incorrect processing of Exif SubIFD which resulted in incorrectly rotated images
  - Fixed font loading on iOS
  - Improved memory management when copying streams internally
@@ -38,7 +40,8 @@ A set of pre-prepared UI views, panels and surfaces for drawing. One of these vi
 
 ### Changes
 
- - None yet.
+ - Added a new `SKMetalView` for iOS and macOS that is powered by the Metal graphics engine
+ - Fixed a crash in WPF when the view would try and get the view rendered size when it wasn't yet rendered
 
 ### Links
 
