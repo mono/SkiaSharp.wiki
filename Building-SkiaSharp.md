@@ -42,25 +42,27 @@ In many cases, you just want to fix a bug in the managed code. If this is the ca
        - .NET Framework 4.6.2 SDK
        - .NET Framework 4.6.2 targeting pack
  - [GTK# 2.12](https://xamarin.azureedge.net/GTKforWindows/Windows/gtk-sharp-2.12.45.msi)
+ - Cake .NET Core Tool
+    - Run `dotnet tool install -g cake.tool`
 
 ### Preparation
 
 The latest master build bits can be downloaded by running the `externals-download` target:
 
 ```
-> .\bootstrapper.ps1 -t externals-download
+> dotnet cake --target=externals-download
 ```
 
 If you need a specific build, you can specify the commit SHA from the git history:
 
 ```
-> .\bootstrapper.ps1 -t externals-download --gitSha=<git-sha>
+> dotnet cake --target=externals-download --gitSha=<git-sha>
 ```
 
 If you want the latest from a specific branch, you can also pass the branch name:
 
 ```
-> .\bootstrapper.ps1 -t externals-download --gitBranch=<git-branch>
+> dotnet cake --target=externals-download --gitBranch=<git-branch>
 ```
 
 
@@ -75,7 +77,7 @@ The **`SkiaSharpSource.sln`** solution is primarily for working with platform-sp
 Once you are finished making changes, you can run the `tests` target and make sure that the tests will pass on CI. There is also the `samples` and `nuget` targets. By adding the `--skipExternals=all` argument, you can let the bootstrapper know that it should _not_ build any native bits, but rather use the bits that were downloaded.
 
 ```
-> .\bootstrapper.ps1 -t everything --skipExternals=all
+> dotnet cake --target=everything --skipExternals=all
 ```
 
 ## Native Building
@@ -124,6 +126,6 @@ In addition to a few extra dependencies, the [Managed-Only build dependencies](#
 ## Generating Documentation
 
 ```
-.\bootstrapper.ps1 -t docs-download-output [--gitSha=<git-sha> | --gitBranch=<git-branch>]
-.\bootstrapper.ps1 -t update-docs
+dotnet cake --target=docs-download-output [--gitSha=<git-sha> | --gitBranch=<git-branch>]
+dotnet cake --target=update-docs
 ```
