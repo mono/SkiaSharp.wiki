@@ -11,6 +11,7 @@ Building
  - [Creating Bindings](https://github.com/mono/SkiaSharp/wiki/Creating-Bindings)
  - [Creating Libraries](https://github.com/mono/SkiaSharp/wiki/Creating-New-Libraries)
  - [Writing Docs](https://github.com/mono/SkiaSharp/wiki/Writing-Docs)
+ - [Branching](https://github.com/mono/SkiaSharp/wiki/Branching)
 
 Docs
 
