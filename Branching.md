@@ -8,7 +8,7 @@ As we need a way to build for more than one "main", we will have multiple target
 Once we feel we are near a release, we will branch from either `main` or `release/#.x` and create a new "release" branch:
 
  - `release/3.0.0-preview.1`  
-   This will contain any last-minute fixes or release specific changes for the #.0.0-preview.1 release. No new features will be added and typically all changes should first go through the appropriate `main` or `release/#.x` branch first.
+   This will contain any last-minute fixes or release specific changes for the `#.0.0-preview.1` release. No new features will be added and typically all changes should first go through the appropriate `main` or `release/#.x` branch first.
 
 As part of the release, we will do a few things:
 
