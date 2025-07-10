@@ -5,6 +5,7 @@ Using
 
 Building
 
+ - [Being a Maintainer](https://github.com/mono/SkiaSharp/wiki/Being-a-Maintainer)
  - [Building SkiaSharp](https://github.com/mono/SkiaSharp/wiki/Building-SkiaSharp)
  - [Building on Linux](https://github.com/mono/SkiaSharp/wiki/Building-on-Linux)
  - [Building on Linux (LEGACY)](https://github.com/mono/SkiaSharp/wiki/Building-on-Linux-(LEGACY))
