@@ -5,6 +5,18 @@ Maintaining **Skia** and **SkiaSharp** is usually a straightforward process, but
 
 Given this variety of users, we’re always careful with how we introduce updates. We want to bring in new features and improvements, while doing our best to avoid breaking existing apps.
 
+**Table of Contents**
+
+- [Update Cadence](#update-cadence)
+- [Updating Native Skia](#updating-native-skia)
+  - [General Update Steps](#general-update-steps)
+  - [Examples](#examples)
+- [Updating .NET SkiaSharp](#updating-net-skiasharp)
+  - [General Update Steps](#general-update-steps-1)
+- [Releasing Updates](#releasing-updates)
+- [Compliance and Dependencies](#compliance-and-dependencies)
+
+
 ---
 
 ## Update Cadence
