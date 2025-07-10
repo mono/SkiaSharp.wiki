@@ -1,4 +1,5 @@
-# Maintaining Skia and SkiaSharp
+> [!NOTE]
+> This document is still a draft.
 
 Maintaining **Skia** and **SkiaSharp** is usually a straightforward process, but it can get complex when APIs change significantly. Still, it's a rewarding experience—SkiaSharp is one of only two major cross-platform graphics libraries, and it's used by a wide range of developers: from indie app creators to component vendors and full UI framework authors.
 
