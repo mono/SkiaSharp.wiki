@@ -18,12 +18,15 @@ Because of this, we aim to:
 
 Chromium Release Channels: https://chromiumdash.appspot.com/branches
 
-|  Channel | Description     |
-|----------|-----------------|
-| Latest   | Canary          |
-| Latest-1 | Dev             |
-| Latest-2 | Beta            |
-| Latest-3 | Stable          |
+> [!NOTE]
+> Skia calls their versions "milestones".
+
+|  Milestone | Channel         |
+|------------|-----------------|
+| Latest     | Canary          |
+| Latest-1   | Dev             |
+| Latest-2   | Beta            |
+| Latest-3   | Stable          |
 
 ---
 
