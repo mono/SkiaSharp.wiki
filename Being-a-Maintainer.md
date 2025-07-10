@@ -19,7 +19,7 @@ Because of this, we aim to:
 
 Chromium Release Channels: https://chromiumdash.appspot.com/branches
 
-> [!NOTE]
+> [!IMPORTANT]
 > Skia calls their versions "milestones".
 
 |  Milestone | Channel         |
