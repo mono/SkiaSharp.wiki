@@ -1,62 +1,92 @@
-Maintaining skia and SkiaSharp is typically a straight forward process, but sometimes things get a bit complex if APIs change drastically.
+# Maintaining Skia and SkiaSharp
+
+Maintaining **Skia** and **SkiaSharp** is usually a straightforward process, but it can get complex when APIs change significantly. Still, it's a rewarding experience—SkiaSharp is one of only two major cross-platform graphics libraries, and it's used by a wide range of developers: from indie app creators to component vendors and full UI framework authors.
+
+Given this variety of users, we’re always careful with how we introduce updates. We want to bring in new features and improvements, while doing our best to avoid breaking existing apps.
+
+---
 
 ## Update Cadence
 
-We at most update once or twice a year (typically). This is to avoid potential update issues because Google commits fast and rolls back often.
+We typically update Skia and SkiaSharp **once or twice a year**. This slower cadence helps reduce instability, since the upstream Skia project (from Google) moves quickly and isn’t versioned in the traditional major/minor sense.
 
-Google updates regularly and it is not really a "versioned" system with major/minor and support. It is a moving head with "stabilization" branches every month or so. Google is free to add, edit, remove and totally rework any API at will as Skia is a public project but still more an internal dependency of Android and Chromium.
+Skia operates as a moving target, with monthly "stabilization" branches. Google can (and often does) add, modify, or remove APIs at any time—Skia remains a public project but is still tightly integrated with internal Chromium and Android development.
 
-Sometimes we can make things better by upstreaming some fixes, or sending CR. But, because we are slow to update, they often take time to reach us and we have to patch our version.
+Because of this, we aim to:
+- **Avoid updating ahead of the stable Chromium branch**, to prevent instability.
+- **Upstream fixes where possible**, though our slower update cycle means we often have to patch locally while we wait.
 
-The versions of skia are Chromium release based and we need to make sure we don't surpass the stable Chromium as that is still under development:
+Chromium Release Channels: https://chromiumdash.appspot.com/branches
 
-* Latest: Canary
-* Latest-1: Dev
-* Latest-2: Beta
-* Latest-3: Stable
+|  Channel | Description     |
+|----------|-----------------|
+| Latest   | Canary          |
+| Latest-1 | Dev             |
+| Latest-2 | Beta            |
+| Latest-3 | Stable          |
 
+---
 
 ## Updating Native Skia
 
-Updating native Skia is usually the simplest but may get complex. There are often merge conflicts, but this is more because Google edits several branches in parallel. Usually in tests and/or infrastructure.
+Updating native Skia is usually manageable, though it can become tricky when there are larger refactors or parallel edits from Google's side.
 
-> We do not offer any API or ABI support or backwards compatibility in the most cases.
+> [!WARNING]
+> Skia does *not* guarantee API or ABI stability, so breaking changes are expected.
 
-The general process would be:
-* Read the changelog to see what might break/change
-* Merge the desired version into a branch from our current versions
-* Fix any issues and get it to compile
-* Identify lost/changed features
-* Start the .NET SkiaSharp update
+### General Update Steps
 
-An update in native Skia can sometimes be very quick if they didn't break anything, but sometimes it is complex with APIs being split and moved around.
+1. Review the upstream changelog for breaking changes.
+2. Merge the target Skia version into a new branch from our current version.
+3. Resolve any merge conflicts and get it compiling.
+4. Identify and adapt to any changed or removed features.
+5. Begin the corresponding SkiaSharp (.NET) update.
 
-An easy example would be they moved a method or reanmed a type. The compiler would complain and we can fix. The changelog will call this out, but the compiler and static assertions will fail the build.
+### Examples
 
-A more complex example would be when they split SkPaint into SkPaint and SkFont. After the change, we had to create a new, composite paint object so we would not break everyone.
+- **Simple Update**: A method was renamed or moved. The compiler errors guide the fixes.
+- **Complex Update**: A structural change, like the split of `SkPaint` into `SkPaint` and `SkFont`, required us to redesign the wrapper API to avoid breaking users.
 
+Timelines can range from **a day** for simple merges to **a week or two** for more involved ones.
+
+---
 
 ## Updating .NET SkiaSharp
 
-Because we have SkiaSharp wrapping the native Skia, we usually have less effort here as we can "fix" any breaks.
+Once native Skia is updated, updating SkiaSharp is typically more straightforward. Since we control the .NET API surface, we can mitigate upstream changes more gracefully.
 
-The general process would be:
-* Update the native Skia
-* Update the implementation of the .NET methods to use any new/changed native APIs
+### General Update Steps
 
-Originally we would want to add all the cool APIs, but since Google iterates often and APIs come, change, vanish frequently, we have to be careful. We do have one benefit of lagging behind, we can check a few versions ahead of us to see if the API is there or what the form is.
+1. Finish updating native Skia.
+2. Update or rewrite .NET methods to match the new native APIs.
+3. Add tests for everything.
+4. Add more tests based on things in the changelog or new features.
 
-I have found this helpful since there was an API added, but the final form was different. This allowed me to ensure the .NET SkiaSharp API was the future form, but still wrapped the current native API. When we eventually bumped a few months later, we did not have to change the .NET API at all.
+We’re selective about which new native APIs to expose right away. Google iterates quickly, and early-stage APIs may be short-lived or evolve significantly. Lagging slightly behind can actually help — by the time we adopt a new feature, it’s often more stable.
 
+We occasionally wrap a stable, future-looking API form even if the underlying native API is still in flux. This reduces future churn in our .NET surface.
+
+---
 
 ## Releasing Updates
 
-We would like to get releases out as fast as possible as previews since this is the best way for people to test. We do have some core users who will often update and give us immediate feedback. 
+We aim to release updates as **previews as early as possible**. This allows our community to test changes and catch regressions early.
 
-I found that notifying folks like Uno, Avalonia, Telerik and Syncfusion will give some really good initial feedback as they have a comprehensive set of controls. I do also want to call out Nick from https://github.com/taublast/DrawnUi who is a great tester of SkiaSharp and his projects pretty much use the latest cool features while being significantly performance minded.
+Some of our core users—including teams like **Uno Platform**, **Avalonia**, **Telerik**, and **Syncfusion** — are incredibly helpful in providing quick, actionable feedback. A special mention to [Nick from DrawnUI](https://github.com/taublast/DrawnUi), who consistently tests the latest features and pushes performance boundaries.
 
-## Compliance
+Since we’re not tied to any specific product cycle, we release when we feel the build is stable and feedback has been positive.
 
-Typically Google is good as this is their product and they have to be compliant. However, it is good to keep an ye on native Skia's DEPS file to see if anything was added.
+If regressions happen, they’re usually rare and quickly fixable, thanks to our established and reliable dependencies.
 
-I want a doc that I can share with others to say "be a maintainer with us. Here's the work to keep this relevant. Google makes X releases a year. We compare the APIs, bind new APIs. Each release historically takes Y hours over Z days. We ship a preview first, and notify people like Telerik to get feedback. We rarely hit a problem and so it goes out in 2 weeks. Risks like compliance, security issues...never happen. We ship when we want. Issues, we get a few and they are usually not severe...can solve some in a few hours. The worse issue we've had in the past 5 years was _____ and it took a week to resolve."
+---
+
+## Compliance and Dependencies
+
+Google generally maintains solid compliance, but it’s always good to keep an eye on their `DEPS` file in native Skia for new dependencies.
+
+We also:
+- Rely on internal tooling to catch licensing or compliance issues.
+- Use scanning tools when needed.
+- Monitor our dependencies and bump versions as soon as any security issues are resolved.
+
+In the rare case that a dependency (e.g., `libpng` or `zlib`) introduces a problem, we typically just wait a short time for the fix and update accordingly. These are very rare.
