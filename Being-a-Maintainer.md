@@ -26,6 +26,7 @@ Being a maintainer has some core responsibilities other than updating the bindin
 * We aim to triage issues within 3 days
 * We aim to triage issues the same day just after a release
 * We aim to review PRs once a week
+* We will release previews before any stable release goes out
 
 
 ### Issue Triage
