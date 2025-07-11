@@ -28,15 +28,17 @@ Being a maintainer has some core responsibilities other than updating the bindin
 
 Even though we are here to ensure the code stays reliable, we are also trying to add new features and continuously improve the project. This is to make sure it stays modern and useful.
 
-* We need to make sure the code is maintainable
-* We need to make sure the APIs are useful
-* We need to make sure the code stays testable and tested
-* We need to make sure that we are adding new APIs that will have a positive impact on the users
-* We need to make sure all supported platforms are working similarly
+* We aim to triage issues within 3 days
+* We aim to triage issues the same day just after a release
+* We aim to review PRs once a week
+
 
 ### Issue Triage
 
-We do not have a large amount of issues being created, but triage is important to spot any regressions or bugs that are impacting customers. The process of triage is mostly a quick read and apply some labels. There is an engagement score to track to ensure nothinbg hot rises to the top needing more immediate attention.
+We do not have a large number of issues being created, but triage is important to spot any regressions or bugs that are impacting customers. 
+
+The process of triage is mostly a quick read and apply some labels. There is an engagement score to track to ensure nothing hot rises to the top needing more immediate attention.
+
 
 > [!NOTE]
 > We are in the process of testing out an AI agent to help with triage, labeling and scoring. 
