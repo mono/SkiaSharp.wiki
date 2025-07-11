@@ -1,27 +1,71 @@
 > [!NOTE]
 > This document is still a draft.
 
-Maintaining **Skia** and **SkiaSharp** is usually a straightforward process, but it can get complex when APIs change significantly. Still, it's a rewarding experience—SkiaSharp is one of only two major cross-platform graphics libraries, and it's used by a wide range of developers: from indie app creators to component vendors and full UI framework authors.
+Maintaining **our fork of Skia** and **SkiaSharp** is usually a straightforward process, but it can get complex when APIs change significantly. Still, it's a rewarding experience - SkiaSharp is one of only two major cross-platform graphics libraries, and it's used by a wide range of developers: from indie app creators to component vendors and full UI framework authors.
 
 Given this variety of users, we’re always careful with how we introduce updates. We want to bring in new features and improvements, while doing our best to avoid breaking existing apps.
 
 **Table of Contents**
 
+- [Responsibilities](#responsibilities)
 - [Update Cadence](#update-cadence)
 - [Updating Native Skia](#updating-native-skia)
-  - [General Update Steps](#general-update-steps)
-  - [Examples](#examples)
 - [Updating .NET SkiaSharp](#updating-net-skiasharp)
-  - [General Update Steps](#general-update-steps-1)
 - [Releasing Updates](#releasing-updates)
 - [Compliance and Dependencies](#compliance-and-dependencies)
 
 
 ---
 
+## Responsibilities
+
+Being a maintainer has some core responsibilities other than updating the bindings. These include issue and PR management.
+
+### Issue Triage
+
+We do not have a large amount of issues being created, but triage is important to spot any regressions or bugs that are impacting customers. The process of triage is mostly a quick read and apply some labels. There is an engagement score to track to ensure nothinbg hot rises to the top needing more immediate attention.
+
+> [!NOTE]
+> We are in the process of testing out an AI agent to help with triage, labeling and scoring. 
+
+#### Labels
+
+There is a workflow that is not actually applying labels yet as we experiment, but can be used to see what labels the AI thinks we need: https://github.com/mono/SkiaSharp/actions/workflows/label-with-ai.yml
+
+#### Scoring
+
+There is also another AI workflow to try and calculate an "engagement score" based on comments, reactions and general interactions. This workflow is running now: https://github.com/mono/SkiaSharp/actions/workflows/engagement-scores.yml 
+
+The project it writes to is still being evaluated to make sure our weights are good/useful: https://github.com/orgs/mono/projects/1/views/14
+
+
+### PR Reviews
+
+Similar to the issues, our PR influx is typically low. There are some fixes and new features from time to time.
+
+Reviewing PRs is mostly making sure the APIs are useful to the general community and do not add any additional burden. However, most changes are smaller fixes or APIs that are useful and long standing.
+
+It is important to make sure that the new code and bugfixes have tests demonstrating the feature. As the upgrades happen, we need to ensure that the feature is covered.
+
+### Rules & Expectations
+
+> [IMPORTANT]
+> The core responsibility of a maintainer is to ensure the code stays maintainable and does not cause regressions to our users.
+
+Even though we are here to ensure the code stays reliable, we are also trying to add new features and continuously improve the project. This is to make sure it stays modern and useful.
+
+* We need to make sure the code is maintainable
+* We need to make sure the APIs are useful
+* We need to make sure the code stays testable and tested
+* We need to make sure that we are adding new APIs that will have a positive impact on the users
+* We need to make sure all supported platforms are working similarly
+
+
+---
+
 ## Update Cadence
 
-We typically update Skia and SkiaSharp **once or twice a year**. This slower cadence helps reduce instability, since the upstream Skia project (from Google) moves quickly and isn’t versioned in the traditional major/minor sense.
+We typically update our fork of Skia and SkiaSharp **once or twice a year**. This slower cadence helps reduce instability, since the upstream Skia project (from Google) moves quickly and isn’t versioned in the traditional major/minor sense.
 
 Skia operates as a moving target, with monthly "stabilization" branches. Google can (and often does) add, modify, or remove APIs at any time—Skia remains a public project but is still tightly integrated with internal Chromium and Android development.
 
