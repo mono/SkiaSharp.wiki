@@ -21,6 +21,19 @@ Given this variety of users, we’re always careful with how we introduce update
 
 Being a maintainer has some core responsibilities other than updating the bindings. These include issue and PR management.
 
+### Basic Rules & Expectations
+
+> [IMPORTANT]
+> The core responsibility of a maintainer is to ensure the code stays maintainable and does not cause regressions to our users.
+
+Even though we are here to ensure the code stays reliable, we are also trying to add new features and continuously improve the project. This is to make sure it stays modern and useful.
+
+* We need to make sure the code is maintainable
+* We need to make sure the APIs are useful
+* We need to make sure the code stays testable and tested
+* We need to make sure that we are adding new APIs that will have a positive impact on the users
+* We need to make sure all supported platforms are working similarly
+
 ### Issue Triage
 
 We do not have a large amount of issues being created, but triage is important to spot any regressions or bugs that are impacting customers. The process of triage is mostly a quick read and apply some labels. There is an engagement score to track to ensure nothinbg hot rises to the top needing more immediate attention.
@@ -46,19 +59,6 @@ Similar to the issues, our PR influx is typically low. There are some fixes and 
 Reviewing PRs is mostly making sure the APIs are useful to the general community and do not add any additional burden. However, most changes are smaller fixes or APIs that are useful and long standing.
 
 It is important to make sure that the new code and bugfixes have tests demonstrating the feature. As the upgrades happen, we need to ensure that the feature is covered.
-
-### Rules & Expectations
-
-> [IMPORTANT]
-> The core responsibility of a maintainer is to ensure the code stays maintainable and does not cause regressions to our users.
-
-Even though we are here to ensure the code stays reliable, we are also trying to add new features and continuously improve the project. This is to make sure it stays modern and useful.
-
-* We need to make sure the code is maintainable
-* We need to make sure the APIs are useful
-* We need to make sure the code stays testable and tested
-* We need to make sure that we are adding new APIs that will have a positive impact on the users
-* We need to make sure all supported platforms are working similarly
 
 
 ---
