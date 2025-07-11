@@ -23,11 +23,6 @@ Being a maintainer has some core responsibilities other than updating the bindin
 
 ### Basic Rules & Expectations
 
-> [!IMPORTANT]
-> The core responsibility of a maintainer is to ensure the code stays maintainable and does not cause regressions to our users.
-
-Even though we are here to ensure the code stays reliable, we are also trying to add new features and continuously improve the project. This is to make sure it stays modern and useful.
-
 * We aim to triage issues within 3 days
 * We aim to triage issues the same day just after a release
 * We aim to review PRs once a week
