@@ -10,23 +10,23 @@ All documentation is now in the [`documentation/`](https://github.com/mono/SkiaS
 
 ### Getting Started
 - **[README](https://github.com/mono/SkiaSharp#readme)** - Installation & quick start
-- **[Building](https://github.com/mono/SkiaSharp/blob/main/documentation/building.md)** - Build from source (Windows/macOS)
-- **[Building on Linux](https://github.com/mono/SkiaSharp/blob/main/documentation/building-linux.md)** - Linux builds
+- **[Building](https://github.com/mono/SkiaSharp/blob/main/documentation/dev/building.md)** - Build from source (Windows/macOS)
+- **[Building on Linux](https://github.com/mono/SkiaSharp/blob/main/documentation/dev/building-linux.md)** - Linux builds
 
 ### Architecture
-- **[Architecture](https://github.com/mono/SkiaSharp/blob/main/documentation/architecture.md)** - Three-layer design
-- **[Memory Management](https://github.com/mono/SkiaSharp/blob/main/documentation/memory-management.md)** - Pointer types & ownership
-- **[Error Handling](https://github.com/mono/SkiaSharp/blob/main/documentation/error-handling.md)** - Error patterns
+- **[Architecture](https://github.com/mono/SkiaSharp/blob/main/documentation/dev/architecture.md)** - Three-layer design
+- **[Memory Management](https://github.com/mono/SkiaSharp/blob/main/documentation/dev/memory-management.md)** - Pointer types & ownership
+- **[Error Handling](https://github.com/mono/SkiaSharp/blob/main/documentation/dev/error-handling.md)** - Error patterns
 
 ### Contributing
-- **[Adding APIs](https://github.com/mono/SkiaSharp/blob/main/documentation/adding-apis.md)** - Create new bindings
-- **[Adding Libraries](https://github.com/mono/SkiaSharp/blob/main/documentation/adding-libraries.md)** - Add new projects
+- **[Adding APIs](https://github.com/mono/SkiaSharp/blob/main/documentation/dev/adding-apis.md)** - Create new bindings
+- **[Adding Libraries](https://github.com/mono/SkiaSharp/blob/main/documentation/dev/adding-libraries.md)** - Add new projects
 - **[Contributing Guide](https://github.com/mono/SkiaSharp/blob/main/CONTRIBUTING.md)** - How to contribute
 
 ### Maintainers
-- **[Maintaining](https://github.com/mono/SkiaSharp/blob/main/documentation/maintaining.md)** - Maintainer guide
-- **[Releasing](https://github.com/mono/SkiaSharp/blob/main/documentation/releasing.md)** - Release checklist
-- **[Versioning](https://github.com/mono/SkiaSharp/blob/main/documentation/versioning.md)** - Version scheme
+- **[Maintaining](https://github.com/mono/SkiaSharp/blob/main/documentation/dev/maintaining.md)** - Maintainer guide
+- **[Releasing](https://github.com/mono/SkiaSharp/blob/main/documentation/dev/releasing.md)** - Release checklist
+- **[Versioning](https://github.com/mono/SkiaSharp/blob/main/documentation/dev/versioning.md)** - Version scheme
 
 ## 🔗 Quick Links
 
